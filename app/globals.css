@@ -49,7 +49,10 @@ select option { background: var(--fondo-2); }
 .mural h1 { margin: 0; max-width: 20ch; font-size: clamp(26px, 3.6vw, 48px); }
 .mural b { display: block; font-weight: 400; font-size: clamp(88px, 14vw, 190px); line-height: 1.05; color: var(--acento); }
 .mural p { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 28px; }
-.mural a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; }
+.panel { min-height: 0; padding-block: clamp(40px, 5vw, 64px); }
+.panel h2 { margin: 0; font: 400 clamp(26px, 3.6vw, 48px)/1.15 var(--f-titulo), sans-serif; }
+.panel h2 b { display: inline; font-size: 1.9em; line-height: 1; vertical-align: -.12em; }
+.mural p a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; }
 .top10 ol { max-width: 1040px; margin: 0 auto; }
 .top10 li { display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: clamp(32px, 6vw, 88px); align-items: center; padding-block: clamp(40px, 5vw, 72px); }
 .top10 li + li { border-top: 1px solid var(--linea); }
@@ -64,7 +67,7 @@ select option { background: var(--fondo-2); }
 /* Portada: las entradas colgadas a distinta altura */
 .portada { display: grid; gap: clamp(28px, 4vw, 48px); }
 .portada-texto { display: grid; grid-template-rows: 1fr auto; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 0 48px; align-items: end; }
-.portada-texto h2 { grid-row: span 2; margin: 0; font: 400 clamp(26px, 3.6vw, 50px)/1.15 var(--f-titulo), sans-serif; text-wrap: balance; }
+.portada-texto h1 { grid-row: span 2; margin: 0; }
 .portada-texto p { max-width: 40ch; }
 .portada-texto .boton { justify-self: start; margin-top: 18px; }
 .tira { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: clamp(10px, 1.5vw, 24px); padding-bottom: 44px; }

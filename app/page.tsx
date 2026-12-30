@@ -4,7 +4,7 @@ import { Estrellas } from "@/components/Estrellas";
 import { Ficha } from "@/components/Ficha";
 import { Inclinado } from "@/components/Inclinado";
 import { Poster } from "@/components/Poster";
-import { Top10 } from "@/components/Top10";
+import { PanelTop10 } from "@/components/Top10";
 import { FAVORITAS, diario, entradaDe, entradas, fecha, getPelis, tops } from "@/lib/datos";
 
 export const revalidate = 3600;
@@ -21,11 +21,11 @@ export default async function Inicio() {
 
   return (
     <>
-      <Top10 top={tops[0]} pelis={pelis} />
+      <PanelTop10 top={tops[0]} pelis={pelis} />
 
-      <section className="portada" id="entradas">
+      <section className="portada">
         <div className="portada-texto">
-          <h2>{pelis.length} pelis vistas. De {entradas.length} guardo la entrada.</h2>
+          <h1>{pelis.length} pelis vistas. De {entradas.length} guardo la entrada.</h1>
           <p>
             La más reciente es del {fecha(ultima.fecha)}: {ultima.cine}, sala {ultima.sala}, butaca {Number(ultima.butaca)}.
           </p>
