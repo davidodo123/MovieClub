@@ -8,7 +8,7 @@ La web lee el RSS de Letterboxd cada hora: lo que registres (nota, review, fecha
 
 ## A mano, y luego desplegar
 
-- **Entradas nuevas:** guarda anverso y reverso en `Escritorio/Tickets de cine` y ejecuta `npm run entradas`. El nombre del archivo tiene que ser el título de Letterboxd. Después completa hora, cine, sala y butaca en `data/entradas.json`.
+- **Entradas nuevas:** hazlas en `/crear-entrada` (`public/crear-entrada.html`), guarda anverso y reverso en `Escritorio/Tickets de cine` y ejecuta `npm run entradas`. El nombre del archivo tiene que ser el título de Letterboxd. Después completa hora, cine, sala y butaca en `data/entradas.json`.
 - **Tops, likes y fichas completas:** exporta tus datos en Letterboxd (Settings, Data) y ejecuta `npm run letterboxd -- "C:/ruta/al/export.zip"`. Las listas que salen están en `LISTAS`, en `scripts/letterboxd.mjs`.
 
 ## Desarrollo
