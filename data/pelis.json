@@ -97,14 +97,14 @@
    },
    {
     "fecha": "2024-12-25",
-    "nota": 4,
+    "nota": 4.5,
     "repetida": false,
     "review": "Como no le metan en el nuevo DCU me voy a cagar en el nuevo superman"
    }
   ],
   "anio": 2022,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": "El caballero oscuro",
@@ -737,7 +737,7 @@
   ],
   "anio": 2012,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": null,
@@ -856,7 +856,7 @@
   ],
   "anio": 2016,
   "nota": 5,
-  "like": false
+  "like": true
  },
  {
   "titulo": null,
@@ -1599,7 +1599,7 @@
   ],
   "anio": 2006,
   "nota": 5,
-  "like": false
+  "like": true
  },
  {
   "titulo": null,
@@ -1824,7 +1824,7 @@
   ],
   "anio": 1995,
   "nota": 4,
-  "like": false
+  "like": true
  },
  {
   "titulo": null,
@@ -1894,7 +1894,7 @@
   ],
   "anio": 1999,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": null,
@@ -2038,7 +2038,7 @@
   ],
   "anio": 2019,
   "nota": 5,
-  "like": false
+  "like": true
  },
  {
   "titulo": "Raya y el último dragón",
@@ -2659,7 +2659,7 @@
   ],
   "anio": 2014,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": null,
@@ -2753,7 +2753,7 @@
   ],
   "anio": 2007,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": "Gru Mi villano favorito",
@@ -2879,7 +2879,7 @@
   ],
   "anio": 2004,
   "nota": 5,
-  "like": false
+  "like": true
  },
  {
   "titulo": "Bob Esponja: Un héroe fuera del agua",
@@ -3434,14 +3434,14 @@
   "visionados": [
    {
     "fecha": "2026-06-15",
-    "nota": 4,
+    "nota": 4.5,
     "repetida": false,
     "review": "La intro es peak, nostalgia pura"
    }
   ],
   "anio": 2001,
-  "nota": 4,
-  "like": false
+  "nota": 4.5,
+  "like": true
  },
  {
   "titulo": "Monstruos University",
@@ -3756,7 +3756,7 @@
   ],
   "anio": 1977,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": "El imperio contraataca",
@@ -3826,7 +3826,7 @@
   ],
   "anio": 2015,
   "nota": 4,
-  "like": false
+  "like": true
  },
  {
   "titulo": "El retorno del Jedi",
@@ -3924,13 +3924,13 @@
   "visionados": [
    {
     "fecha": "2025-08-08",
-    "nota": 2.5,
+    "nota": 2,
     "repetida": true,
     "review": "Traer al casting original, Palpatine esta vivo a pesar de haber caido y ver su muerte y la extraña conexion que tienen Rey y Kylo de una extraña conexion que se pueden dar cosas me parecen bastante xd.\r\nLa primera peli el concepto estaba muy bien, un aire fresco y una nueva prota con un origen que esta en duda daba mucho futuro, y con un villano que podria ser muy top con la Primera Orden. \r\nPienso que se cargan bastante de las otras pelis y parece una desesperada de Disney por traer el cast original e ir matandolos en cada peli para dar hype supongo."
    }
   ],
   "anio": 2019,
-  "nota": 2.5,
+  "nota": 2,
   "like": false
  },
  {
@@ -4566,7 +4566,7 @@
   ],
   "anio": 2014,
   "nota": 4,
-  "like": false
+  "like": true
  },
  {
   "titulo": "X-Men: Primera Generación",
@@ -4601,7 +4601,7 @@
   ],
   "anio": 2011,
   "nota": 4,
-  "like": false
+  "like": true
  },
  {
   "titulo": null,
@@ -4856,7 +4856,7 @@
   ],
   "anio": 2007,
   "nota": 4,
-  "like": false
+  "like": true
  },
  {
   "titulo": "Transformers: La venganza de los caídos",
@@ -5620,7 +5620,7 @@
   ],
   "anio": 1988,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": null,
@@ -5646,7 +5646,7 @@
   "anio": 2022,
   "url": "https://boxd.it/COP4",
   "nota": 5,
-  "like": false,
+  "like": true,
   "visionados": [
    {
     "fecha": "2026-10-22",
@@ -6102,7 +6102,7 @@
   ],
   "anio": 2016,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": "[•REC]",
@@ -6251,7 +6251,7 @@
   ],
   "anio": 2016,
   "nota": 4,
-  "like": false
+  "like": true
  },
  {
   "titulo": "(500) días juntos",
@@ -6349,7 +6349,7 @@
   ],
   "anio": 2015,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": "Piratas del Caribe: La maldición de la Perla Negra",
@@ -7036,7 +7036,7 @@
   ],
   "anio": 2022,
   "nota": 4,
-  "like": false
+  "like": true
  },
  {
   "titulo": "El maquinista",
@@ -7144,7 +7144,7 @@
   ],
   "anio": 2023,
   "nota": 4,
-  "like": false
+  "like": true
  },
  {
   "titulo": "La ciudad de las estrellas (La La Land)",
@@ -7332,7 +7332,7 @@
   "anio": 2016,
   "url": "https://boxd.it/aNGk",
   "nota": 4.5,
-  "like": false,
+  "like": true,
   "visionados": [
    {
     "fecha": "2026-10-10",
@@ -7447,7 +7447,7 @@
   ],
   "anio": 2011,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": null,
@@ -7674,7 +7674,7 @@
   ],
   "anio": 2001,
   "nota": 5,
-  "like": false
+  "like": true
  },
  {
   "titulo": "Los Juegos del Hambre: En llamas",
@@ -7709,7 +7709,7 @@
   ],
   "anio": 2013,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": null,
@@ -8183,7 +8183,7 @@
   ],
   "anio": 2023,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": "Déjame salir",
@@ -8245,7 +8245,7 @@
   ],
   "anio": 2004,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": "El viento se levanta",
@@ -9262,7 +9262,7 @@
   ],
   "anio": 1968,
   "nota": 5,
-  "like": false
+  "like": true
  },
  {
   "titulo": null,
@@ -9722,7 +9722,7 @@
   ],
   "anio": 1922,
   "nota": 4,
-  "like": false
+  "like": true
  },
  {
   "titulo": "Cisne negro",
@@ -9853,14 +9853,14 @@
   "visionados": [
    {
     "fecha": "2025-01-01",
-    "nota": 4,
+    "nota": 4.5,
     "repetida": false,
     "review": "Skibidi toilet"
    }
   ],
   "anio": 2018,
-  "nota": 4,
-  "like": false
+  "nota": 4.5,
+  "like": true
  },
  {
   "titulo": "Avatar: El sentido del agua",
@@ -10364,7 +10364,7 @@
   ],
   "anio": 2014,
   "nota": 4,
-  "like": false
+  "like": true
  },
  {
   "titulo": "Kingsman: El círculo de oro",
@@ -10677,13 +10677,13 @@
   "visionados": [
    {
     "fecha": "2025-01-17",
-    "nota": 4,
+    "nota": 3.5,
     "repetida": false,
     "review": "Confío en James Gumm con este universo"
    }
   ],
   "anio": 2021,
-  "nota": 4,
+  "nota": 3.5,
   "like": false
  },
  {
@@ -11103,7 +11103,7 @@
   ],
   "anio": 2013,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": "El reino de los cielos",
@@ -11161,13 +11161,13 @@
   "visionados": [
    {
     "fecha": "2025-02-08",
-    "nota": 4,
+    "nota": 3.5,
     "repetida": false,
     "review": "El tío se hablaba con 3 a la vez y se ha quedado chill de cojones"
    }
   ],
   "anio": 2011,
-  "nota": 4,
+  "nota": 3.5,
   "like": false
  },
  {
@@ -11384,7 +11384,7 @@
   ],
   "anio": 1989,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": null,
@@ -11524,7 +11524,7 @@
   ],
   "anio": 2007,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": null,
@@ -11698,7 +11698,7 @@
   "anio": 2019,
   "url": "https://boxd.it/icFU",
   "nota": 4,
-  "like": false,
+  "like": true,
   "visionados": [
    {
     "fecha": "2026-05-27",
@@ -11748,7 +11748,7 @@
   ],
   "anio": 2022,
   "nota": 4,
-  "like": false
+  "like": true
  },
  {
   "titulo": "Fantástico Sr. Fox",
@@ -11914,7 +11914,7 @@
   ],
   "anio": 2012,
   "nota": 4,
-  "like": false
+  "like": true
  },
  {
   "titulo": "La red social",
@@ -11947,7 +11947,7 @@
   ],
   "anio": 2010,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": null,
@@ -12415,7 +12415,7 @@
    },
    {
     "fecha": "2025-05-02",
-    "nota": 4,
+    "nota": 5,
     "repetida": false,
     "review": "El live action de The Croods"
    }
@@ -12463,7 +12463,7 @@
   ],
   "anio": 2025,
   "nota": 4,
-  "like": false
+  "like": true
  },
  {
   "titulo": "Destino final",
@@ -12586,13 +12586,13 @@
   "visionados": [
    {
     "fecha": "2025-05-06",
-    "nota": 4,
+    "nota": 3.5,
     "repetida": false,
     "review": "Si alguna vez estoy borracho y drogado, pensaría en esta peli"
    }
   ],
   "anio": 1973,
-  "nota": 4,
+  "nota": 3.5,
   "like": false
  },
  {
@@ -12630,7 +12630,7 @@
   ],
   "anio": 2002,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": "Los pecadores",
@@ -12699,13 +12699,13 @@
   "visionados": [
    {
     "fecha": "2025-05-11",
-    "nota": 3.5,
+    "nota": 2.5,
     "repetida": false,
     "review": "Me la esperaba peor por la crítica, pero me ha sorprendido. Que el villano sea dark flash me ha gustaba pero hubiera sido mejor flash reverso en mi opinión. Si no hubiera tanto Chi o que lo hubiesen perfeccionado más hubiera sido muy top"
    }
   ],
   "anio": 2023,
-  "nota": 3.5,
+  "nota": 2.5,
   "like": false
  },
  {
@@ -13740,7 +13740,7 @@
   ],
   "anio": 2002,
   "nota": 4,
-  "like": false
+  "like": true
  },
  {
   "titulo": null,
@@ -14068,7 +14068,7 @@
   ],
   "anio": 1986,
   "nota": 4,
-  "like": false
+  "like": true
  },
  {
   "titulo": "Memories of Murder (Crónica de un asesino en serie)",
@@ -14103,7 +14103,7 @@
   ],
   "anio": 2003,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": "Dunkerque",
@@ -14206,7 +14206,7 @@
   ],
   "anio": 2004,
   "nota": 5,
-  "like": false
+  "like": true
  },
  {
   "titulo": "Harry Potter y el cáliz de fuego",
@@ -14521,7 +14521,7 @@
   ],
   "anio": 2010,
   "nota": 5,
-  "like": false
+  "like": true
  },
  {
   "titulo": null,
@@ -14725,14 +14725,14 @@
   "visionados": [
    {
     "fecha": "2025-06-14",
-    "nota": 4,
+    "nota": 4.5,
     "repetida": false,
     "review": "Elle and I me ha parecido puro cine, pero no supera a la primera ni de coña"
    }
   ],
   "anio": 2004,
-  "nota": 4,
-  "like": false
+  "nota": 4.5,
+  "like": true
  },
  {
   "titulo": null,
@@ -15250,13 +15250,13 @@
   "visionados": [
    {
     "fecha": "2025-06-26",
-    "nota": 3.5,
+    "nota": 3,
     "repetida": false,
     "review": "Vibes KDA"
    }
   ],
   "anio": 2025,
-  "nota": 3.5,
+  "nota": 3,
   "like": false
  },
  {
@@ -15332,7 +15332,7 @@
   ],
   "anio": 2022,
   "nota": 4,
-  "like": false
+  "like": true
  },
  {
   "titulo": null,
@@ -15362,7 +15362,7 @@
   "anio": 2022,
   "url": "https://boxd.it/FwZw",
   "nota": 4,
-  "like": false,
+  "like": true,
   "visionados": [
    {
     "fecha": "2025-07-01",
@@ -15788,13 +15788,13 @@
   "visionados": [
    {
     "fecha": "2025-07-23",
-    "nota": 3.5,
+    "nota": 4,
     "repetida": true,
     "review": "Ha envejecido muy mal el cgi"
    }
   ],
   "anio": 2015,
-  "nota": 3.5,
+  "nota": 4,
   "like": false
  },
  {
@@ -15823,19 +15823,19 @@
   "visionados": [
    {
     "fecha": "2025-11-05",
-    "nota": 4,
+    "nota": 3.5,
     "repetida": true,
     "review": null
    },
    {
     "fecha": "2025-07-25",
-    "nota": 4,
+    "nota": 3.5,
     "repetida": false,
     "review": "Los pelos de punta con la poscreditos"
    }
   ],
   "anio": 2025,
-  "nota": 4,
+  "nota": 3.5,
   "like": false
  },
  {
@@ -15905,7 +15905,7 @@
   ],
   "anio": 2015,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": "Jurassic World: Dominion",
@@ -16043,7 +16043,7 @@
   ],
   "anio": 1999,
   "nota": 5,
-  "like": false
+  "like": true
  },
  {
   "titulo": "El origen del planeta de los simios",
@@ -16079,7 +16079,7 @@
   ],
   "anio": 2011,
   "nota": 4,
-  "like": false
+  "like": true
  },
  {
   "titulo": null,
@@ -16144,13 +16144,13 @@
   "visionados": [
    {
     "fecha": "2025-08-14",
-    "nota": 1,
+    "nota": 0.5,
     "repetida": false,
     "review": "Menos mal que cancelaron este universo"
    }
   ],
   "anio": 2024,
-  "nota": 1,
+  "nota": 0.5,
   "like": false
  },
  {
@@ -16257,7 +16257,7 @@
   ],
   "anio": 2024,
   "nota": 4,
-  "like": false
+  "like": true
  },
  {
   "titulo": "Shin Chan: El Superhéroe",
@@ -16289,13 +16289,13 @@
   "visionados": [
    {
     "fecha": "2025-08-17",
-    "nota": 3,
+    "nota": 2.5,
     "repetida": false,
     "review": null
    }
   ],
   "anio": 2023,
-  "nota": 3,
+  "nota": 2.5,
   "like": false
  },
  {
@@ -16433,14 +16433,14 @@
   "visionados": [
    {
     "fecha": "2025-08-23",
-    "nota": 3.5,
+    "nota": 4,
     "repetida": false,
     "review": null
    }
   ],
   "anio": 2014,
-  "nota": 3.5,
-  "like": false
+  "nota": 4,
+  "like": true
  },
  {
   "titulo": "Jurassic World: El renacer",
@@ -16575,12 +16575,12 @@
   "nombre": "Together",
   "anio": 2025,
   "url": "https://boxd.it/LdFE",
-  "nota": 3.5,
+  "nota": 3,
   "like": false,
   "visionados": [
    {
     "fecha": "2025-08-28",
-    "nota": 3.5,
+    "nota": 3,
     "repetida": false,
     "review": null
    }
@@ -16683,13 +16683,13 @@
   "visionados": [
    {
     "fecha": "2025-08-30",
-    "nota": 4,
+    "nota": 3.5,
     "repetida": false,
     "review": "Porque en mi cabeza suena “Sparks” en esa escena"
    }
   ],
   "anio": 2025,
-  "nota": 4,
+  "nota": 3.5,
   "like": false
  },
  {
@@ -16764,7 +16764,7 @@
   ],
   "anio": 2022,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": "Gru 2. Mi villano favorito",
@@ -16868,7 +16868,7 @@
   ],
   "anio": 1972,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": "Wallace y Gromit: La venganza se sirve con plumas",
@@ -17086,7 +17086,7 @@
   ],
   "anio": 2025,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": null,
@@ -17376,7 +17376,7 @@
   ],
   "anio": 2025,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": null,
@@ -17825,7 +17825,7 @@
   "anio": 2017,
   "url": "https://boxd.it/bC8e",
   "nota": 4,
-  "like": false,
+  "like": true,
   "visionados": [
    {
     "fecha": "2025-10-26",
@@ -18050,13 +18050,13 @@
   "visionados": [
    {
     "fecha": "2025-11-06",
-    "nota": 3,
+    "nota": 2.5,
     "repetida": false,
     "review": "Muy chula los filtros"
    }
   ],
   "anio": 2025,
-  "nota": 3,
+  "nota": 2.5,
   "like": false
  },
  {
@@ -18124,7 +18124,7 @@
   "anio": 2025,
   "url": "https://boxd.it/Ecsg",
   "nota": 4,
-  "like": false,
+  "like": true,
   "visionados": [
    {
     "fecha": "2025-11-15",
@@ -18267,13 +18267,13 @@
   "visionados": [
    {
     "fecha": "2025-11-11",
-    "nota": 4,
+    "nota": 3.5,
     "repetida": false,
     "review": "La noche mas tranquila de el hormiguero"
    }
   ],
   "anio": 2023,
-  "nota": 4,
+  "nota": 3.5,
   "like": false
  },
  {
@@ -18409,7 +18409,7 @@
   "anio": 2022,
   "url": "https://boxd.it/y4qa",
   "nota": 4,
-  "like": false,
+  "like": true,
   "visionados": [
    {
     "fecha": "2025-11-17",
@@ -18453,7 +18453,7 @@
   ],
   "anio": 1950,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": "El mago de Oz",
@@ -18624,7 +18624,7 @@
   ],
   "anio": 2017,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": "My Hero Academia: Misión mundial de héroes",
@@ -18981,7 +18981,7 @@
   ],
   "anio": 1998,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": "Un lugar tranquilo: Día uno",
@@ -19158,7 +19158,7 @@
   ],
   "anio": 2000,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": "Bob Esponja: Un héroe al rescate",
@@ -19298,7 +19298,7 @@
   ],
   "anio": 1999,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": "Fumar provoca tos",
@@ -19440,7 +19440,7 @@
   ],
   "anio": 2013,
   "nota": 4,
-  "like": false
+  "like": true
  },
  {
   "titulo": null,
@@ -19536,13 +19536,13 @@
   "visionados": [
    {
     "fecha": "2026-01-06",
-    "nota": 4.5,
+    "nota": 4,
     "repetida": false,
     "review": null
    }
   ],
   "anio": 2021,
-  "nota": 4.5,
+  "nota": 4,
   "like": false
  },
  {
@@ -19571,13 +19571,13 @@
   "visionados": [
    {
     "fecha": "2026-01-08",
-    "nota": 4.5,
+    "nota": 4,
     "repetida": false,
     "review": null
    }
   ],
   "anio": 1982,
-  "nota": 4.5,
+  "nota": 4,
   "like": false
  },
  {
@@ -19639,14 +19639,14 @@
   "visionados": [
    {
     "fecha": "2026-01-14",
-    "nota": 5,
+    "nota": 4.5,
     "repetida": false,
     "review": null
    }
   ],
   "anio": 2013,
-  "nota": 5,
-  "like": false
+  "nota": 4.5,
+  "like": true
  },
  {
   "titulo": "Antes del atardecer",
@@ -19822,7 +19822,7 @@
   ],
   "anio": 2026,
   "nota": 4,
-  "like": false
+  "like": true
  },
  {
   "titulo": "La Lego Ninjago película",
@@ -20033,7 +20033,7 @@
   ],
   "anio": 2025,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": null,
@@ -20103,7 +20103,7 @@
   ],
   "anio": 2010,
   "nota": 4,
-  "like": false
+  "like": true
  },
  {
   "titulo": null,
@@ -20175,7 +20175,7 @@
   ],
   "anio": 2020,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": "Un simple accidente",
@@ -20895,7 +20895,7 @@
   ],
   "anio": 2026,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": null,
@@ -21150,7 +21150,7 @@
   ],
   "anio": 2026,
   "nota": 4,
-  "like": false
+  "like": true
  },
  {
   "titulo": null,
@@ -21221,7 +21221,7 @@
   ],
   "anio": 1999,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": null,
@@ -21257,7 +21257,7 @@
   ],
   "anio": 2007,
   "nota": 4,
-  "like": false
+  "like": true
  },
  {
   "titulo": null,
@@ -21293,7 +21293,7 @@
   ],
   "anio": 2009,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": null,
@@ -21329,7 +21329,7 @@
   ],
   "anio": 2012,
   "nota": 4,
-  "like": false
+  "like": true
  },
  {
   "titulo": "Evangelion: 3.0+1.01 Thrice Upon a Time",
@@ -21365,7 +21365,7 @@
   ],
   "anio": 2021,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": null,
@@ -21583,7 +21583,7 @@
   ],
   "anio": 2026,
   "nota": 4,
-  "like": false
+  "like": true
  },
  {
   "titulo": "Scary Movie: Terroríficamente Incorrecta",
@@ -21657,7 +21657,7 @@
   ],
   "anio": 2026,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": "Las ovejas detectives",
@@ -21692,7 +21692,7 @@
   ],
   "anio": 2026,
   "nota": 4,
-  "like": false
+  "like": true
  },
  {
   "titulo": "He-Man y los Masters del Universo",
@@ -21870,7 +21870,7 @@
   ],
   "anio": 2026,
   "nota": 3.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": null,
@@ -21906,7 +21906,7 @@
   ],
   "anio": 2021,
   "nota": 4,
-  "like": false
+  "like": true
  },
  {
   "titulo": "El libro de la vida",
@@ -21941,7 +21941,7 @@
   ],
   "anio": 2014,
   "nota": 4,
-  "like": false
+  "like": true
  },
  {
   "titulo": "SEND HELP (Enviad ayuda)",
@@ -22041,7 +22041,7 @@
   "anio": 2025,
   "url": "https://boxd.it/PNqo",
   "nota": 4,
-  "like": false,
+  "like": true,
   "visionados": [
    {
     "fecha": "2026-09-11",
@@ -22503,7 +22503,7 @@
   "anio": 2026,
   "url": "https://boxd.it/QFQU",
   "nota": 4.5,
-  "like": false,
+  "like": true,
   "visionados": [
    {
     "fecha": "2026-07-19",
@@ -22880,7 +22880,7 @@
   ],
   "anio": 2026,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": null,
@@ -23058,7 +23058,7 @@
   ],
   "anio": 2013,
   "nota": 5,
-  "like": false
+  "like": true
  },
  {
   "titulo": "Un gran viaje atrevido y maravilloso",
@@ -23949,7 +23949,7 @@
   "anio": 1998,
   "url": "https://boxd.it/1VFw",
   "nota": 4,
-  "like": false,
+  "like": true,
   "visionados": [
    {
     "fecha": "2026-09-19",
@@ -23991,7 +23991,7 @@
   "anio": 1992,
   "url": "https://boxd.it/29yE",
   "nota": 4,
-  "like": false,
+  "like": true,
   "visionados": [
    {
     "fecha": "2026-09-20",
@@ -24106,7 +24106,7 @@
   ],
   "anio": 2026,
   "nota": 4,
-  "like": false
+  "like": true
  },
  {
   "titulo": null,
@@ -24176,7 +24176,7 @@
   ],
   "anio": 2026,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": "Los que se quedan",
@@ -24353,7 +24353,7 @@
   ],
   "anio": 1997,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": null,
@@ -24387,7 +24387,7 @@
   ],
   "anio": 2026,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": null,
@@ -24559,7 +24559,7 @@
   ],
   "anio": 2026,
   "nota": 4,
-  "like": false
+  "like": true
  },
  {
   "titulo": "En el corazón de la bestia",
@@ -25203,7 +25203,7 @@
   ],
   "anio": 1976,
   "nota": 4,
-  "like": false
+  "like": true
  },
  {
   "titulo": "Apocalipsis Z: el principio del fin",
@@ -25421,7 +25421,7 @@
   ],
   "anio": 2026,
   "nota": 4,
-  "like": false
+  "like": true
  },
  {
   "titulo": null,
@@ -26512,7 +26512,7 @@
   ],
   "anio": 2006,
   "nota": 4,
-  "like": false
+  "like": true
  },
  {
   "titulo": null,
@@ -26687,7 +26687,7 @@
   ],
   "anio": 2021,
   "nota": 4,
-  "like": false
+  "like": true
  },
  {
   "titulo": "Dune: Parte tres",
@@ -27035,7 +27035,7 @@
   ],
   "anio": 2026,
   "nota": 4.5,
-  "like": false
+  "like": true
  },
  {
   "titulo": null,
@@ -27176,12 +27176,7 @@
   "like": false
  },
  {
-  "slug": "josephine-2026",
-  "nombre": "Josephine",
   "titulo": null,
-  "anio": 2026,
-  "nota": 4.5,
-  "like": false,
   "director": "Beth de Araújo",
   "reparto": [
    "Mason Reeves",
@@ -27203,7 +27198,12 @@
   "sinopsis": "After eight-year-old Josephine accidentally witnesses a brutal assault, she begins acting out violently to protect herself. This emotional trauma leads to conflicts between her parents as they search for justice and a way to feel safe again.",
   "idioma": "en",
   "tmdb": 1299329,
-  "url": "https://letterboxd.com/davidodo/film/josephine-2026/",
+  "slug": "josephine-2026",
+  "nombre": "Josephine",
+  "anio": 2026,
+  "nota": 4.5,
+  "like": false,
+  "url": "https://boxd.it/NzPA",
   "visionados": [
    {
     "fecha": "2026-12-28",
@@ -27215,12 +27215,7 @@
   "revisada": true
  },
  {
-  "slug": "i-love-boosters-2026",
-  "nombre": "I Love Boosters",
   "titulo": null,
-  "anio": 2026,
-  "nota": 3,
-  "like": false,
   "director": "Boots Riley",
   "reparto": [
    "Keke Palmer",
@@ -27243,7 +27238,12 @@
   "sinopsis": "A fearless crew of inventive young women turn shoplifting into a radical act of defiance.",
   "idioma": "en",
   "tmdb": 1227877,
-  "url": "https://letterboxd.com/davidodo/film/i-love-boosters/",
+  "slug": "i-love-boosters-2026",
+  "nombre": "I Love Boosters",
+  "anio": 2026,
+  "nota": 3,
+  "like": false,
+  "url": "https://boxd.it/KBIU",
   "visionados": [
    {
     "fecha": "2026-12-29",
@@ -27255,12 +27255,7 @@
   "revisada": true
  },
  {
-  "slug": "the-unknown-2026",
-  "nombre": "The Unknown",
   "titulo": null,
-  "anio": 2026,
-  "nota": 3,
-  "like": false,
   "director": "Arthur Harari",
   "reparto": [
    "Léa Seydoux",
@@ -27283,7 +27278,12 @@
   "sinopsis": "Photographer David Zimmerman rarely leaves home until friends bring him to a wild party. He becomes fixated on a mysterious woman and follows her. By dawn, his life transforms - he awakens in her body.",
   "idioma": "en",
   "tmdb": 1182935,
-  "url": "https://letterboxd.com/davidodo/film/the-unknown-2026/",
+  "slug": "the-unknown-2026",
+  "nombre": "The Unknown",
+  "anio": 2026,
+  "nota": 3,
+  "like": false,
+  "url": "https://boxd.it/IR98",
   "visionados": [
    {
     "fecha": "2026-12-29",
@@ -27295,12 +27295,7 @@
   "revisada": true
  },
  {
-  "slug": "insidious-out-of-the-further-2026",
-  "nombre": "Insidious: Out of the Further",
   "titulo": null,
-  "anio": 2026,
-  "nota": 1,
-  "like": false,
   "director": "Jacob Chase",
   "reparto": [
    "Amelia Eve",
@@ -27322,7 +27317,12 @@
   "sinopsis": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
   "idioma": "en",
   "tmdb": 1291595,
-  "url": "https://letterboxd.com/davidodo/film/insidious-out-of-the-further/",
+  "slug": "insidious-out-of-the-further-2026",
+  "nombre": "Insidious: Out of the Further",
+  "anio": 2026,
+  "nota": 1,
+  "like": false,
+  "url": "https://boxd.it/Ngwa",
   "visionados": [
    {
     "fecha": "2026-12-28",
@@ -27334,12 +27334,7 @@
   "revisada": true
  },
  {
-  "slug": "metamorphosis-2012",
-  "nombre": "Metamorphosis",
   "titulo": null,
-  "anio": 2012,
-  "nota": 0.5,
-  "like": false,
   "director": "Chris Swanton",
   "reparto": [
    "Eirik Bar",
@@ -27361,7 +27356,12 @@
   "sinopsis": "Gregor Samsa, a traveling salesman, wakes up in his bed to find himself transformed into a large insect. After the metamorphosis, he becomes confined to his room and neglected by his family.",
   "idioma": "en",
   "tmdb": 462284,
-  "url": "https://letterboxd.com/davidodo/film/metamorphosis-2012/",
+  "slug": "metamorphosis-2012",
+  "nombre": "Metamorphosis",
+  "anio": 2012,
+  "nota": 0.5,
+  "like": false,
+  "url": "https://boxd.it/gx9Q",
   "visionados": [
    {
     "fecha": "2026-12-29",
@@ -27373,12 +27373,7 @@
   "revisada": true
  },
  {
-  "slug": "pinocchio-unstrung-2026",
-  "nombre": "Pinocchio: Unstrung",
   "titulo": null,
-  "anio": 2026,
-  "nota": 1,
-  "like": false,
   "director": "Rhys Frake-Waterfield",
   "reparto": [
    "Jude Evan Lloyd",
@@ -27401,7 +27396,12 @@
   "sinopsis": "Influenced by a sinister Cricket and created by Geppetto, Pinocchio launches a violent crusade to carve himself into a real boy like his brother James, one piece at a time.",
   "idioma": "en",
   "tmdb": 1232569,
-  "url": "https://letterboxd.com/davidodo/film/pinocchio-unstrung/",
+  "slug": "pinocchio-unstrung-2026",
+  "nombre": "Pinocchio: Unstrung",
+  "anio": 2026,
+  "nota": 1,
+  "like": false,
+  "url": "https://boxd.it/KO6u",
   "visionados": [
    {
     "fecha": "2026-12-30",
@@ -27413,12 +27413,7 @@
   "revisada": true
  },
  {
-  "slug": "fjord-2026",
-  "nombre": "Fjord",
   "titulo": null,
-  "anio": 2026,
-  "nota": 3.5,
-  "like": false,
   "director": "Cristian Mungiu",
   "reparto": [
    "Sebastian Stan",
@@ -27439,7 +27434,12 @@
   "sinopsis": "Following the deaths of Mihai's parents, Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's family. There, they grow close to their neighbors, the Halbergs, whose warmth gives them hope for a fresh start. But the fragile peace begins to unravel when the Gheorghiu family’s young daughter, Elia, arrives at school covered in bruises.",
   "idioma": "en",
   "tmdb": 1401459,
-  "url": "https://letterboxd.com/davidodo/film/fjord-2026/",
+  "slug": "fjord-2026",
+  "nombre": "Fjord",
+  "anio": 2026,
+  "nota": 3.5,
+  "like": false,
+  "url": "https://boxd.it/RVja",
   "visionados": [
    {
     "fecha": "2026-12-30",

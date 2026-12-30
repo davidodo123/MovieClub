@@ -12,6 +12,7 @@
     "start": "next start",
     "tipos": "tsc --noEmit",
     "letterboxd": "node scripts/letterboxd.mjs",
+    "guardar": "node scripts/guardar.mjs",
     "entradas": "node scripts/entradas.mjs"
   },
   "dependencies": {

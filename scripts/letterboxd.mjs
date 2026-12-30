@@ -6,17 +6,12 @@ import { existsSync, mkdtempSync, readFileSync, statSync, writeFileSync } from "
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { clave, leerRss, mezclar, slug, texto } from "../lib/util.mjs";
+import { completar, ficha } from "./ficha.mjs";
 
 const USUARIO = "davidodo";
 const PELIS = new URL("../data/pelis.json", import.meta.url);
 const TOPS = new URL("../data/tops.json", import.meta.url);
 const LISTAS = ["top-2026-1", "top-2025", "top-150-movies", "una-al-ano-no-hace-dano", "sagas-fav", "christopher-nolan", "wes-anderson", "james-bond"];
-const GENEROS = {
-  Action: "Acción", Adventure: "Aventura", Animation: "Animación", Comedy: "Comedia", Crime: "Crimen",
-  Documentary: "Documental", Drama: "Drama", Family: "Familia", Fantasy: "Fantasía", History: "Historia",
-  Horror: "Terror", Music: "Música", Mystery: "Misterio", Romance: "Romance", "Science Fiction": "Ciencia ficción",
-  Thriller: "Suspense", "TV Movie": "Película de TV", War: "Bélica", Western: "Western",
-};
 
 let dir = process.argv[2];
 if (!dir || !existsSync(dir)) {
@@ -115,27 +110,6 @@ const tops = LISTAS.filter((l) => existsSync(path.join(dir, `lists/${l}.csv`))).
   };
 });
 
-async function ficha(url) {
-  const r = await fetch(url, { headers: { "User-Agent": "Mozilla/5.0" }, signal: AbortSignal.timeout(20000) });
-  if (!r.ok) throw new Error(`${r.status}`);
-  const html = await r.text();
-  const crudo = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)?.[1];
-  if (!crudo) throw new Error("sin ficha");
-  const j = JSON.parse(crudo.replace(/\/\*[\s\S]*?\*\//g, ""));
-  const dur = j.duration?.match(/PT(?:(\d+)H)?(?:(\d+)M)?/);
-  const esPeli = html.match(/data-tmdb-type="(\w+)"/)?.[1] === "movie";
-  return {
-    director: j.director?.map((d) => d.name).join(", ") || null,
-    reparto: (j.actor ?? []).slice(0, 8).map((a) => a.name),
-    generos: [j.genre ?? []].flat().map((g) => GENEROS[g] ?? g),
-    minutos: dur ? Number(dur[1] ?? 0) * 60 + Number(dur[2] ?? 0) || null : null,
-    poster: j.image ?? null,
-    sinopsis: j.description ? texto(j.description) : null,
-    idioma: j.description ? "en" : null,
-    tmdb: esPeli ? Number(html.match(/data-tmdb-id="(\d+)"/)?.[1]) || null : null,
-  };
-}
-
 const slugs = new Map(pelis.map((p) => [p.slug, p]));
 const viejosTops = existsSync(TOPS) ? JSON.parse(readFileSync(TOPS, "utf8")) : [];
 const posters = new Map(viejosTops.flatMap((t) => t.pelis).filter((x) => x.poster).map((x) => [x.url, x.poster]));
@@ -145,11 +119,7 @@ const sueltas = tops.flatMap((t) => t.pelis).filter((x) => !slugs.has(x.slug));
 for (const x of sueltas) x.poster = posters.get(x.url) ?? null;
 
 const cola = [
-  ...pelis.filter((p) => !p.poster || (!p.sinopsis && !p.revisada)).map((p) => async () => {
-    const f = await ficha(p.url.replace(`/${USUARIO}/film/`, "/film/").replace(/(\/film\/[^/]+\/).*/, "$1"));
-    for (const k in f) if (p[k] == null || p[k].length === 0) p[k] = f[k];
-    p.revisada = true;
-  }),
+  ...pelis.filter((p) => !p.poster || (!p.sinopsis && !p.revisada)).map((p) => () => completar(p)),
   ...[...new Set(sueltas.filter((x) => !x.poster).map((x) => x.url))].map((url) => async () => {
     const { poster } = await ficha(url);
     for (const x of sueltas) if (x.url === url) x.poster = poster;

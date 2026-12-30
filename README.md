@@ -6,6 +6,8 @@ Next.js. Los datos salen de Letterboxd y de la carpeta "Tickets de cine".
 
 La web lee el RSS de Letterboxd cada hora: lo que registres (nota, review, fecha) aparece sin desplegar.
 
+El RSS solo trae las 10 últimas pelis, así que GitHub las guarda cada día en `data/pelis.json` (`.github/workflows/letterboxd.yml`, o `npm run guardar`).
+
 ## A mano, y luego desplegar
 
 - **Entradas nuevas:** hazlas en `/crear-entrada` (`public/crear-entrada.html`), guarda anverso y reverso en `Escritorio/Tickets de cine` y ejecuta `npm run entradas`. El nombre del archivo tiene que ser el título de Letterboxd. Después completa hora, cine, sala y butaca en `data/entradas.json`.

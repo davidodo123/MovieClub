@@ -34,10 +34,10 @@
     "poster": null
    },
    {
-    "nombre": "Tony",
+    "nombre": "Josephine",
     "anio": 2026,
-    "slug": "tony-2026",
-    "url": "https://boxd.it/OJaa",
+    "slug": "josephine-2026",
+    "url": "https://boxd.it/NzPA",
     "poster": null
    },
    {
@@ -45,6 +45,13 @@
     "anio": 2026,
     "slug": "the-odyssey-2026",
     "url": "https://boxd.it/QFQU",
+    "poster": null
+   },
+   {
+    "nombre": "Tony",
+    "anio": 2026,
+    "slug": "tony-2026",
+    "url": "https://boxd.it/OJaa",
     "poster": null
    },
    {
@@ -171,6 +178,13 @@
     "anio": 2026,
     "slug": "disclosure-day-2026",
     "url": "https://boxd.it/MDJY",
+    "poster": null
+   },
+   {
+    "nombre": "Fjord",
+    "anio": 2026,
+    "slug": "fjord-2026",
+    "url": "https://boxd.it/RVja",
     "poster": null
    },
    {
@@ -321,6 +335,13 @@
     "poster": null
    },
    {
+    "nombre": "I Love Boosters",
+    "anio": 2026,
+    "slug": "i-love-boosters-2026",
+    "url": "https://boxd.it/KBIU",
+    "poster": null
+   },
+   {
     "nombre": "The Mandalorian and Grogu",
     "anio": 2026,
     "slug": "the-mandalorian-and-grogu-2026",
@@ -339,6 +360,13 @@
     "anio": 2026,
     "slug": "the-punisher-one-last-kill-2026",
     "url": "https://boxd.it/Thla",
+    "poster": null
+   },
+   {
+    "nombre": "The Unknown",
+    "anio": 2026,
+    "slug": "the-unknown-2026",
+    "url": "https://boxd.it/IR98",
     "poster": null
    },
    {
@@ -559,10 +587,24 @@
     "poster": null
    },
    {
+    "nombre": "Insidious: Out of the Further",
+    "anio": 2026,
+    "slug": "insidious-out-of-the-further-2026",
+    "url": "https://boxd.it/Ngwa",
+    "poster": null
+   },
+   {
     "nombre": "Return to Silent Hill",
     "anio": 2026,
     "slug": "return-to-silent-hill-2026",
     "url": "https://boxd.it/po3C",
+    "poster": null
+   },
+   {
+    "nombre": "Pinocchio: Unstrung",
+    "anio": 2026,
+    "slug": "pinocchio-unstrung-2026",
+    "url": "https://boxd.it/KO6u",
     "poster": null
    },
    {
@@ -637,6 +679,13 @@
     "poster": null
    },
    {
+    "nombre": "Chainsaw Man – The Movie: Reze Arc",
+    "anio": 2025,
+    "slug": "chainsaw-man-the-movie-reze-arc-2025",
+    "url": "https://boxd.it/Kgyu",
+    "poster": null
+   },
+   {
     "nombre": "Marty Supreme",
     "anio": 2025,
     "slug": "marty-supreme-2025",
@@ -662,13 +711,6 @@
     "anio": 2025,
     "slug": "sinners-2025",
     "url": "https://boxd.it/KQMM",
-    "poster": null
-   },
-   {
-    "nombre": "Chainsaw Man – The Movie: Reze Arc",
-    "anio": 2025,
-    "slug": "chainsaw-man-the-movie-reze-arc-2025",
-    "url": "https://boxd.it/Kgyu",
     "poster": null
    },
    {
@@ -819,13 +861,6 @@
     "poster": null
    },
    {
-    "nombre": "TRON: Ares",
-    "anio": 2025,
-    "slug": "tron-ares-2025",
-    "url": "https://boxd.it/jqdM",
-    "poster": null
-   },
-   {
     "nombre": "The Phoenician Scheme",
     "anio": 2025,
     "slug": "the-phoenician-scheme-2025",
@@ -851,20 +886,6 @@
     "anio": 2025,
     "slug": "bring-her-back-2025",
     "url": "https://boxd.it/Hxlc",
-    "poster": null
-   },
-   {
-    "nombre": "KPop Demon Hunters",
-    "anio": 2025,
-    "slug": "kpop-demon-hunters-2025",
-    "url": "https://boxd.it/ufwK",
-    "poster": null
-   },
-   {
-    "nombre": "Together",
-    "anio": 2025,
-    "slug": "together-2025",
-    "url": "https://boxd.it/LdFE",
     "poster": null
    },
    {
@@ -910,6 +931,13 @@
     "poster": null
    },
    {
+    "nombre": "Together",
+    "anio": 2025,
+    "slug": "together-2025",
+    "url": "https://boxd.it/LdFE",
+    "poster": null
+   },
+   {
     "nombre": "A Big Bold Beautiful Journey",
     "anio": 2025,
     "slug": "a-big-bold-beautiful-journey-2025",
@@ -921,6 +949,13 @@
     "anio": 2025,
     "slug": "jurassic-world-rebirth-2025",
     "url": "https://boxd.it/KUeE",
+    "poster": null
+   },
+   {
+    "nombre": "KPop Demon Hunters",
+    "anio": 2025,
+    "slug": "kpop-demon-hunters-2025",
+    "url": "https://boxd.it/ufwK",
     "poster": null
    },
    {
@@ -942,13 +977,6 @@
     "anio": 2025,
     "slug": "wake-up-dead-man-2025",
     "url": "https://boxd.it/uAKS",
-    "poster": null
-   },
-   {
-    "nombre": "Ballad of a Small Player",
-    "anio": 2025,
-    "slug": "ballad-of-a-small-player-2025",
-    "url": "https://boxd.it/MuZ4",
     "poster": null
    },
    {
@@ -987,6 +1015,13 @@
     "poster": null
    },
    {
+    "nombre": "TRON: Ares",
+    "anio": 2025,
+    "slug": "tron-ares-2025",
+    "url": "https://boxd.it/jqdM",
+    "poster": null
+   },
+   {
     "nombre": "Companion",
     "anio": 2025,
     "slug": "companion-2025",
@@ -1001,17 +1036,17 @@
     "poster": null
    },
    {
+    "nombre": "Ballad of a Small Player",
+    "anio": 2025,
+    "slug": "ballad-of-a-small-player-2025",
+    "url": "https://boxd.it/MuZ4",
+    "poster": null
+   },
+   {
     "nombre": "The Monkey",
     "anio": 2025,
     "slug": "the-monkey-2025",
     "url": "https://boxd.it/Gwiu",
-    "poster": null
-   },
-   {
-    "nombre": "The Housemaid",
-    "anio": 2025,
-    "slug": "the-housemaid-2025",
-    "url": "https://boxd.it/QFEO",
     "poster": null
    },
    {
@@ -1026,6 +1061,13 @@
     "anio": 2025,
     "slug": "the-smashing-machine-2025",
     "url": "https://boxd.it/syUC",
+    "poster": null
+   },
+   {
+    "nombre": "The Housemaid",
+    "anio": 2025,
+    "slug": "the-housemaid-2025",
+    "url": "https://boxd.it/QFEO",
     "poster": null
    },
    {

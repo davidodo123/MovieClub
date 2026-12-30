@@ -1,0 +1,28 @@
+# Guarda cada día las pelis nuevas de Letterboxd. Para hacerlo ya: Actions, "Guardar pelis", Run workflow.
+name: Guardar pelis
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/letterboxd.yml]
+permissions:
+  contents: write
+concurrency: guardar-pelis
+jobs:
+  guardar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: node scripts/guardar.mjs
+      - run: |
+          git diff --quiet && echo "Nada nuevo" && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Pelis nuevas de Letterboxd" data/pelis.json
+          git push
