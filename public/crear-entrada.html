@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><title>Crear entrada · Davidodo</title>
 <meta name="description" content="Crea una entrada de cine coleccionable con su anverso y su reverso, y descárgala en PNG o PDF.">
-<meta name="theme-color" content="#0c1a22">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;500;600&family=Barlow:wght@400;500;600&family=Michroma&family=Oswald:wght@500&family=Playfair+Display:wght@600&family=Limelight&family=Special+Elite&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Barlow+Semi+Condensed:wght@400;500;600&family=Barlow:wght@400;500;600&family=Michroma&family=Oswald:wght@500&family=Playfair+Display:wght@600&family=Limelight&family=Special+Elite&display=swap">
 <style>
 :root{color-scheme:light dark;--red:#8e1b2b;--deep:#6d1220;--bg:light-dark(#fff,#1d1012);--ink:light-dark(#241013,#f8e9e6);--soft:light-dark(#6b4a4e,#cfa9a9);--line:light-dark(#dcc9c8,#573338);--field:light-dark(#fff,#2a181b);--act:light-dark(#8e1b2b,#ffb3a8);--onact:light-dark(#fff,#3a0a12)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -18,16 +18,18 @@ button,input,textarea,select{font:inherit;color:inherit}
 </style>
 <!-- Colores y cabecera de la web. Lo demás es el creador original -->
 <style>
-:root{color-scheme:dark;--red:#17323f;--deep:#0c1a22;--bg:#0c1a22;--ink:#eaf1f3;--soft:#a3b8c1;--line:#56737f;--field:#132833;--act:#f4a877;--onact:#14100d}
+:root{color-scheme:light;--red:#f3f2f0;--deep:#f3f2f0;--bg:#fff;--ink:#15130f;--soft:#5d5a55;--line:#85817a;--field:#fff;--act:#c4122d;--onact:#fff}
+body,#panel h1,#panel h2,.cabecera{font-family:"Instrument Sans",sans-serif!important}
+#stage button{filter:drop-shadow(0 6px 10px #0003)!important}
 :focus-visible{outline-color:var(--act)}
-#auto{background:#132833!important}#auto input{background:var(--bg)!important}
-dialog::backdrop{background:#071118ee!important}
-.cabecera{display:flex;flex-wrap:wrap;align-items:center;gap:0 32px;padding:12px clamp(16px,4vw,56px);font:500 18px/1.5 "Barlow Semi Condensed",sans-serif}
+#auto{background:#f3f2f0!important}#auto input{background:var(--bg)!important}
+dialog::backdrop{background:#fffffff2!important}
+.cabecera{display:flex;flex-wrap:wrap;align-items:center;gap:0 32px;padding:12px clamp(16px,4vw,56px);font-size:17px;border-bottom:1px solid var(--ink)}
 .cabecera a{color:inherit;text-decoration:none;white-space:nowrap}.cabecera a:hover{color:var(--act)}
-.cabecera .logo{font:400 20px/1 Michroma,sans-serif;padding:14px 0}
+.cabecera .logo{font-size:22px;line-height:1;font-weight:500;padding:14px 0}
 .cabecera nav{display:flex;gap:clamp(16px,4vw,24px);margin-left:auto}.cabecera nav a{padding:10px 0;border-bottom:2px solid transparent}
 .cabecera nav a[aria-current]{border-color:var(--act)}
-#panel h1{font:400 26px/1.2 Michroma,sans-serif;margin-bottom:10px}
+#panel h1{font-size:34px;line-height:1.05;font-weight:400;letter-spacing:-.02em;margin-bottom:10px}
 @media(min-width:900px){main #stage{height:calc(100vh - 74px)}main #stage canvas{height:min(calc(100vh - 110px),calc(100vw - 540px))}}
 @media(max-width:640px){.cabecera nav{margin:0;width:100%;justify-content:space-between}}
 </style></head><body>
