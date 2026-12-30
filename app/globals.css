@@ -190,7 +190,6 @@ blockquote { font-size: clamp(22px, 2.5vw, 36px); line-height: 1.28; font-weight
 .marco { display: block; position: relative; perspective: 900px; --x: .5; --y: .5; }
 .capa { display: block; position: relative; transition: transform .35s cubic-bezier(.2, .8, .2, 1), box-shadow .35s; border-radius: 4px; }
 .asoma { pointer-events: none; position: absolute; top: 2%; left: 19%; width: 62%; transition: transform .45s cubic-bezier(.2, .9, .25, 1.15); }
-.abanico .poster { transition: transform .4s cubic-bezier(.2, .8, .2, 1); }
 .estrellas path { transform-box: fill-box; transform-origin: center; }
 @keyframes encender { from { transform: scale(.2); opacity: 0; } 60% { transform: scale(1.3); opacity: 1; } }
 
@@ -207,11 +206,6 @@ blockquote { font-size: clamp(22px, 2.5vw, 36px); line-height: 1.28; font-weight
   a:is(:hover, :focus-visible) .estrellas g:nth-child(3) path { animation-delay: 140ms; }
   a:is(:hover, :focus-visible) .estrellas g:nth-child(4) path { animation-delay: 210ms; }
   a:is(:hover, :focus-visible) .estrellas g:nth-child(5) path { animation-delay: 280ms; }
-  .listas a:is(:hover, :focus-visible) .poster { transform: translateY(-8px) rotate(-2deg); }
-  .listas a:is(:hover, :focus-visible) .poster:nth-child(2) { transition-delay: 30ms; }
-  .listas a:is(:hover, :focus-visible) .poster:nth-child(3) { transition-delay: 60ms; }
-  .listas a:is(:hover, :focus-visible) .poster:nth-child(4) { transition-delay: 90ms; }
-  .listas a:is(:hover, :focus-visible) .poster:nth-child(5) { transition-delay: 120ms; }
   .ticket-giro:hover .ticket-caras { transform: rotateY(16deg); }
   .ticket-giro.vuelta:hover .ticket-caras { transform: rotateY(196deg); }
   a:active > .marco > .capa { transform: scale(.97); }
