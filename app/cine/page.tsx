@@ -1,6 +1,6 @@
-/* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Entrada } from "@/components/Entrada";
 import { Estrellas } from "@/components/Estrellas";
 import { entradas, fecha, getPelis } from "@/lib/datos";
 
@@ -23,7 +23,7 @@ export default async function Cine() {
               return (
                 <li key={e.id}>
                   <Link href={`/peli/${e.peli}`}>
-                    <img src={`/entradas/${e.id}-anverso.webp`} alt="" width={720} height={1440} loading="lazy" />
+                    <Entrada id={e.id} perezosa />
                     <span className="ficha-nombre">{p?.nombre}</span>
                     <span className="ficha-pie">{fecha(e.fecha, { day: "numeric", month: "long" })} <Estrellas nota={p?.nota ?? null} alto={13} /></span>
                   </Link>

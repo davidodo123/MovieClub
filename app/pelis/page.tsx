@@ -9,7 +9,7 @@ export const metadata: Metadata = { title: "Pelis", description: "Todas las peli
 export default async function Pelis() {
   const pelis = (await getPelis()).reverse().map((p) => ({
     slug: p.slug, nombre: p.nombre, titulo: p.titulo, anio: p.anio, nota: p.nota, poster: p.poster,
-    director: p.director, generos: p.generos, vista: p.visionados[0]?.fecha ?? "", cine: !!entradaDe(p.slug),
+    director: p.director, generos: p.generos, vista: p.visionados[0]?.fecha ?? "", entrada: entradaDe(p.slug)?.id,
   }));
   return (
     <>

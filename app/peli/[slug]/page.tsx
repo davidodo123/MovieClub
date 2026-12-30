@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import type { CSSProperties } from "react";
 import { Estrellas } from "@/components/Estrellas";
 import { Ficha } from "@/components/Ficha";
+import { Inclinado } from "@/components/Inclinado";
 import { Poster } from "@/components/Poster";
 import { Ticket } from "@/components/Ticket";
 import { entradaDe, entradas, fecha, getPeli, getPelis, tops } from "@/lib/datos";
@@ -44,7 +45,7 @@ export default async function PeliPagina({ params }: Props) {
   return (
     <article className="peli" style={e && ({ "--acento": e.color } as CSSProperties)}>
       <header className="peli-cabeza">
-        <Poster src={p.poster} alt={`Póster de ${p.nombre}`} prioridad ancho="(max-width: 640px) 58vw, 380px" />
+        <Inclinado><Poster src={p.poster} alt={`Póster de ${p.nombre}`} prioridad ancho="(max-width: 640px) 58vw, 380px" /></Inclinado>
         <div>
           <h1>{p.nombre}</h1>
           {p.titulo && <p className="subtitulo">{p.titulo}</p>}
@@ -93,7 +94,7 @@ export default async function PeliPagina({ params }: Props) {
       {relacionadas.length > 0 && (
         <section>
           <h2>De la misma saga o dirección</h2>
-          <ul className="rejilla corta">{relacionadas.map((x) => <li key={x.slug}><Ficha p={{ ...x, cine: !!entradaDe(x.slug) }} /></li>)}</ul>
+          <ul className="rejilla corta">{relacionadas.map((x) => <li key={x.slug}><Ficha p={{ ...x, entrada: entradaDe(x.slug)?.id }} /></li>)}</ul>
         </section>
       )}
     </article>

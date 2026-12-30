@@ -1,9 +1,10 @@
-/* eslint-disable @next/next/no-img-element */
 import Link from "next/link";
+import { Entrada } from "@/components/Entrada";
 import { Estrellas } from "@/components/Estrellas";
 import { Ficha } from "@/components/Ficha";
+import { Inclinado } from "@/components/Inclinado";
 import { Poster } from "@/components/Poster";
-import { FAVORITAS, diario, entradas, fecha, getPelis, tops } from "@/lib/datos";
+import { FAVORITAS, diario, entradaDe, entradas, fecha, getPelis, tops } from "@/lib/datos";
 
 export const revalidate = 3600;
 
@@ -32,7 +33,7 @@ export default async function Inicio() {
           {entradas.slice(0, 6).map((e) => (
             <li key={e.id}>
               <Link href={`/peli/${e.peli}`} aria-label={`${porSlug.get(e.peli!)?.nombre}, vista en el cine el ${fecha(e.fecha)}`}>
-                <img src={`/entradas/${e.id}-anverso.webp`} alt="" width={720} height={1440} />
+                <Entrada id={e.id} />
               </Link>
             </li>
           ))}
@@ -45,7 +46,7 @@ export default async function Inicio() {
           {recientes.map(({ peli, v }) => (
             <li key={peli.slug + v.fecha}>
               <time dateTime={v.fecha!}>{fecha(v.fecha!, { day: "numeric", month: "short" })}</time>
-              <Ficha p={{ ...peli, nota: v.nota }} />
+              <Ficha p={{ ...peli, nota: v.nota, entrada: entradaDe(peli.slug)?.id }} />
             </li>
           ))}
         </ul>
@@ -54,7 +55,7 @@ export default async function Inicio() {
       {primera && (
         <section className="opiniones">
           <article className="opinion-grande">
-            <Link href={`/peli/${primera.peli.slug}`}><Poster src={primera.peli.poster} alt={`Póster de ${primera.peli.nombre}`} ancho="(max-width: 640px) 150px, 250px" /></Link>
+            <Link href={`/peli/${primera.peli.slug}`}><Inclinado asoma={entradaDe(primera.peli.slug)?.id}><Poster src={primera.peli.poster} alt={`Póster de ${primera.peli.nombre}`} ancho="(max-width: 640px) 150px, 250px" /></Inclinado></Link>
             <div>
               <h2>Última review</h2>
               <blockquote>{primera.v.review}</blockquote>
@@ -78,14 +79,14 @@ export default async function Inicio() {
         <div className="titular"><h2>{topAnio.nombre}</h2><Link href={`/tops/${topAnio.slug}`}>Los {topAnio.pelis.length} puestos</Link></div>
         <ol className="podio">
           {topAnio.pelis.slice(0, 5).map((x, i) => (
-            <li key={x.slug}><Ficha puesto={i + 1} ancho={i ? undefined : "(max-width: 640px) 92vw, 360px"} p={{ ...x, nota: porSlug.get(x.slug)?.nota ?? null, poster: porSlug.get(x.slug)?.poster ?? x.poster }} /></li>
+            <li key={x.slug}><Ficha puesto={i + 1} ancho={i ? undefined : "(max-width: 640px) 92vw, 360px"} p={{ ...x, nota: porSlug.get(x.slug)?.nota ?? null, poster: porSlug.get(x.slug)?.poster ?? x.poster, entrada: entradaDe(x.slug)?.id }} /></li>
           ))}
         </ol>
       </section>
 
       <section className="favoritas">
         <h2>Las de siempre</h2>
-        <ul>{favoritas.map((p) => <li key={p.slug}><Ficha p={p} nota={false} /></li>)}</ul>
+        <ul>{favoritas.map((p) => <li key={p.slug}><Ficha p={{ ...p, entrada: entradaDe(p.slug)?.id }} nota={false} /></li>)}</ul>
       </section>
     </>
   );

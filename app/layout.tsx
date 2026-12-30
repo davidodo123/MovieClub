@@ -3,6 +3,7 @@ import { Barlow_Semi_Condensed, Michroma } from "next/font/google";
 import Link from "next/link";
 import { Horizonte } from "@/components/Horizonte";
 import { Nav } from "@/components/Nav";
+import { Raton } from "@/components/Raton";
 import { PERFIL } from "@/lib/datos";
 import "./globals.css";
 
@@ -22,6 +23,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="es" className={`${texto.variable} ${titulo.variable}`}>
       <body>
+        <Raton />
         <a className="saltar" href="#contenido">Saltar al contenido</a>
         <header className="cabecera">
           <Link href="/" className="logo">Davidodo</Link>

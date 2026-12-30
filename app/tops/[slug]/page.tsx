@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Ficha } from "@/components/Ficha";
 import { Poster } from "@/components/Poster";
-import { getPelis, tops } from "@/lib/datos";
+import { entradaDe, getPelis, tops } from "@/lib/datos";
 
 export const revalidate = 3600;
 export const dynamicParams = false;
@@ -29,7 +29,7 @@ export default async function TopPagina({ params }: Props) {
           const p = porSlug.get(x.slug);
           return (
             <li key={x.slug}>
-              {p ? <Ficha p={p} puesto={conPuesto ? i + 1 : undefined} /> : (
+              {p ? <Ficha p={{ ...p, entrada: entradaDe(p.slug)?.id }} puesto={conPuesto ? i + 1 : undefined} /> : (
                 <div className="ficha pendiente"><Poster src={x.poster} /><span className="ficha-nombre">{x.nombre}</span><span className="ficha-pie">{x.anio}, sin ver</span></div>
               )}
             </li>

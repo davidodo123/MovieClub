@@ -37,7 +37,7 @@ export function Catalogo({ pelis }: { pelis: Fila[] }) {
         (!b || plano(`${p.nombre} ${p.titulo ?? ""} ${p.director ?? ""} ${p.anio}`).includes(b)) &&
         (!genero || p.generos.includes(genero)) &&
         (!nota || p.nota === Number(nota)) &&
-        (!cine || p.cine))
+        (!cine || p.entrada))
       .sort((ORDEN[orden] ?? ORDEN.vista)[1]);
   }, [pelis, q, genero, nota, orden, cine]);
 
