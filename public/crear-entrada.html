@@ -83,7 +83,7 @@ dialog{border:0;padding:0;background:none;max-width:none;max-height:none}dialog:
 dialog img{display:block;height:min(88svh,180vw);aspect-ratio:1/2;cursor:zoom-out}
 </style>
 <h1>Crear entrada</h1>
-<p class="note">Toca un ticket para verlo en grande. La película de muestra es inventada.</p>
+<p class="note">Toca un ticket para verlo en grande. La película de muestra es inventada. Tus entradas se guardan solo en este navegador: descarga las que quieras conservar.</p>
 <div id="list" aria-label="Tu colección"></div>
 <div class="row"><button class="b p" id="keep">Guardar ticket</button><button class="b" id="new">Ticket nuevo</button><button class="b" id="dup">Duplicar</button><button class="b" id="del">Borrar</button></div>
 <p id="kmsg" role="status" style="margin:10px 0 0;font-size:15px"></p><div class="row"><button class="b" id="inst" hidden></button><button class="b" id="show" hidden>Abrir la carpeta</button><button class="b" id="chg" hidden>Cambiar carpeta</button></div>
@@ -92,7 +92,7 @@ dialog img{display:block;height:min(88svh,180vw);aspect-ratio:1/2;cursor:zoom-ou
 <div id="form"></div>
 <h2>Descargar</h2>
 <div class="row"><button class="b p" id="dF">Anverso PNG</button><button class="b p" id="dB">Reverso PNG</button><button class="b" id="d1">PDF A4, 6 copias</button><button class="b" id="dA">PDF A4, colección</button></div>
-<p class="note" style="margin-top:10px">Cada ticket sale a 6,3 × 12,6 cm, 6 por hoja. Imprime a doble cara, girando por el lado largo y al 100 %. La colección se guarda solo en este navegador.</p>
+<p class="note" style="margin-top:10px">Cada ticket sale a 6,3 × 12,6 cm, 6 por hoja. Imprime a doble cara, girando por el lado largo y al 100 %.</p>
 <p id="msg" role="status"></p>
 </div></main>
 <dialog id="dlg" aria-label="Ticket en grande"><img id="big" alt="Ticket ampliado"></dialog>
@@ -307,7 +307,7 @@ const write=async(n,b)=>{const f=await file(n);await dk.fs.writeFile(f,new Uint8
 const free=async n=>{const[,a,x]=n.match(/^(.*?)((?:-anverso)?\.\w+)$/);let k=1,o=a;while(await dk.fs.exists(await file(o+x)))o=a+'-'+(++k);return o};
 const name=()=>(cur.f.btitle||'ticket').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^\w]+/g,'-').replace(/^-|-$/g,'').toLowerCase()||'ticket';
 // Página abierta en el navegador (Edge o Chrome): eliges la carpeta una vez y se recuerda
-let loc=null;const solo=window.top===window.self,canLoc=solo&&!!window.showDirectoryPicker,HINT=`La primera vez que guardes, elige la carpeta «${FOLDER}» del Escritorio.`;
+let loc=null;const solo=window.top===window.self,canLoc=solo&&!!window.showDirectoryPicker,HINT='La primera vez que guardes, elige una carpeta de tu ordenador para las entradas.';
 const locDb=(m,f)=>new Promise(r=>{try{const q=indexedDB.open('tickets-carpeta',1);q.onupgradeneeded=()=>q.result.createObjectStore('c');q.onerror=()=>r();q.onsuccess=()=>{const d=q.result;try{const t=d.transaction('c',m),g=f(t.objectStore('c'));t.oncomplete=()=>{r(g.result);d.close()};t.onerror=t.onabort=()=>{r();d.close()}}catch{r();d.close()}}}catch{r()}});
 const choose=async()=>{loc=await window.showDirectoryPicker({id:'tickets',mode:'readwrite',startIn:'desktop'});await locDb('readwrite',s=>s.put(loc,'dir'));$('chg').hidden=false;return loc};
 const locDir=async()=>{if(!loc)return choose();const o={mode:'readwrite'};if(await loc.queryPermission(o)!='granted'&&await loc.requestPermission(o)!='granted')throw new DOMException('','NotAllowedError');
@@ -328,7 +328,7 @@ $('dB').onclick=()=>save(name()+'-reverso.png',async()=>blob(await mk(back,cur),
 $('keep').onclick=async()=>{const t=cur,base=((parseInt(t.f.num)?t.f.num.replace(/\W/g,'')+'-':'')+name());$('keep').disabled=true;km('Guardando…');
  if(!dk&&!dl&&solo){try{const o=film(t),d=canLoc?await locDir():null,A=await blob(await mk(front,t),'image/png'),B=await blob(await mk(back,t),'image/png'),a=' - anverso.png',b=' - reverso.png';
   if(d){const n=t.locSaved&&t.locBase==o?t.locSaved:await locFree(d,o,[a,b]);await locWrite(d,n+a,A);await locWrite(d,n+b,B);t.locSaved=n;t.locBase=o;await put(t);km(`Guardado en la carpeta «${d.name}»: ${n}, anverso y reverso.`)}
-  else{drop(o+a,A);drop(o+b,B);km('Las dos caras están en Descargas. Para que vayan a la carpeta del Escritorio, abre la página con Edge o Chrome.')}}catch(e){km(LERR(e))}$('keep').disabled=false;return}
+  else{drop(o+a,A);drop(o+b,B);km('Se han descargado las dos caras. Las tienes en Descargas.')}}catch(e){km(LERR(e))}$('keep').disabled=false;return}
  try{const A=await blob(await mk(front,t),'image/png'),B=await blob(await mk(back,t),'image/png');
   if(dk){let o=t.saved;if(!o||t.base!=base)o=await free(base+'-anverso.png');await write(o+'-anverso.png',A);await write(o+'-reverso.png',B);t.saved=o;t.base=base;await put(t);km(`Guardado en el Escritorio, carpeta ${FOLDER}: anverso y reverso.`)}
   else if(dl){await dl.save({filename:base+'-anverso.png',data:A});await dl.save({filename:base+'-reverso.png',data:B});km('Descargadas las dos caras. Para que vayan solas a la carpeta del Escritorio, usa la app de ordenador.')}
