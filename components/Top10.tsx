@@ -1,5 +1,6 @@
 /* eslint-disable @next/next/no-img-element */
 import Link from "next/link";
+import { Apertura } from "@/components/Apertura";
 import { Estrellas } from "@/components/Estrellas";
 import { Inclinado } from "@/components/Inclinado";
 import { Poster } from "@/components/Poster";
@@ -36,11 +37,8 @@ export function Top10({ top, pelis }: { top: Top; pelis: Peli[] }) {
 
   return (
     <section className="top10">
-      <header className="mural">
-        <Mural pelis={vistas} />
-        <h1><b>{vistas.length}</b> pelis en {anio}. Me quedo con diez.</h1>
-        <p><Link href={`/tops/${top.slug}`}>Ver los {top.pelis.length} puestos</Link></p>
-      </header>
+      <Apertura posters={vistas.flatMap((p) => p.poster?.replace("/w500/", "/w92/").replace("-0-600-0-900-crop", "-0-70-0-105-crop") ?? [])} total={vistas.length} anio={anio} />
+      <div className="titular"><h1>Mi top 10 de {anio}</h1><Link href={`/tops/${top.slug}`}>Ver los {top.pelis.length} puestos</Link></div>
       <ol>
         {top.pelis.slice(0, 10).map((x, i) => {
           const p = porSlug.get(x.slug);

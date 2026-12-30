@@ -41,18 +41,26 @@ select option { background: var(--fondo-2); }
 .boton:hover { color: #14100d; background: color-mix(in srgb, var(--acento) 82%, white); }
 .mas { display: flex; margin: 48px auto 0; }
 
-/* Top 10: se abre con el mural de todo lo visto en el año y después van los puestos, alternando lado */
-.mural { position: relative; display: grid; align-content: center; justify-items: center; gap: 24px; min-height: min(72vh, 620px); margin: calc(-1 * clamp(28px, 5vw, 64px)) calc(50% - 50vw) 0; padding: 40px var(--borde); text-align: center; overflow: hidden; isolation: isolate; }
+/* Panel del inicio que lleva al top 10 */
+.mural { position: relative; display: grid; align-content: center; justify-items: center; gap: 24px; margin: calc(-1 * clamp(28px, 5vw, 64px)) calc(50% - 50vw) 0; padding: clamp(40px, 5vw, 64px) var(--borde); text-align: center; overflow: hidden; isolation: isolate; }
 .mural-posters { position: absolute; inset: 0; z-index: -1; display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 4px; align-content: start; opacity: .3; mask-image: linear-gradient(#000 55%, transparent); }
 .mural-posters img { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; }
 .mural::after { content: ""; position: absolute; inset: 0; z-index: -1; background: radial-gradient(closest-side, color-mix(in srgb, var(--fondo) 78%, transparent), transparent); }
-.mural h1 { margin: 0; max-width: 20ch; font-size: clamp(26px, 3.6vw, 48px); }
-.mural b { display: block; font-weight: 400; font-size: clamp(88px, 14vw, 190px); line-height: 1.05; color: var(--acento); }
-.mural p { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 28px; }
-.panel { min-height: 0; padding-block: clamp(40px, 5vw, 64px); }
 .panel h2 { margin: 0; font: 400 clamp(26px, 3.6vw, 48px)/1.15 var(--f-titulo), sans-serif; }
-.panel h2 b { display: inline; font-size: 1.9em; line-height: 1; vertical-align: -.12em; }
-.mural p a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; }
+.panel h2 b { font-weight: 400; font-size: 1.9em; line-height: 1; vertical-align: -.12em; color: var(--acento); }
+
+/* Top 10: apertura a pantalla completa y después los puestos, alternando lado */
+.apertura { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; background: var(--fondo); touch-action: none; transition: opacity .55s, transform .55s; animation: retirar 0s 12s forwards; }
+.apertura canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.apertura p { position: relative; max-width: 20ch; padding: 20px; text-align: center; font: 400 clamp(26px, 3.6vw, 48px)/1.15 var(--f-titulo), sans-serif; text-wrap: balance; opacity: 0; transform: translateY(24px); transition: opacity .45s, transform .55s cubic-bezier(.2, .8, .2, 1); }
+.apertura p b { display: block; font-weight: 400; font-size: clamp(88px, 14vw, 190px); line-height: 1.05; color: var(--acento); }
+.apertura:is(.frase, .sale) p { opacity: 1; transform: none; }
+.apertura.sale { opacity: 0; transform: scale(1.06); pointer-events: none; }
+.apertura button { position: absolute; right: 20px; bottom: 20px; min-height: 44px; padding: 8px 22px; background: var(--fondo); border: 1px solid var(--suave); border-radius: 4px; cursor: pointer; }
+@keyframes retirar { to { visibility: hidden; } } /* si el JavaScript no carga, no tapa la página */
+@media (prefers-reduced-motion: reduce) { .apertura { display: none; } }
+.top10 .titular { margin-bottom: 0; }
+.top10 h1 { margin: 0; }
 .top10 ol { max-width: 1040px; margin: 0 auto; }
 .top10 li { display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: clamp(32px, 6vw, 88px); align-items: center; padding-block: clamp(40px, 5vw, 72px); }
 .top10 li + li { border-top: 1px solid var(--linea); }
