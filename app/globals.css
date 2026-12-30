@@ -11,8 +11,8 @@
   --salto: clamp(56px, 8vw, 112px);
 }
 * { box-sizing: border-box; }
-html { background: var(--fondo); scroll-padding-top: 24px; }
-body { margin: 0; color: var(--tinta); font: 400 18px/1.55 var(--f-texto), sans-serif; min-height: 100dvh; display: flex; flex-direction: column; }
+html { background: var(--fondo); scroll-padding-top: 24px; overflow-x: clip; }
+body { margin: 0; color: var(--tinta); font: 400 18px/1.55 var(--f-texto), sans-serif; min-height: 100dvh; display: flex; flex-direction: column; overflow-x: clip; }
 main { flex: 1; width: 100%; max-width: 1440px; margin: 0 auto; padding: clamp(28px, 5vw, 64px) var(--borde) var(--salto); }
 h1, h2, p, ul, ol, dl, dd, blockquote { margin: 0; padding: 0; }
 ul, ol { list-style: none; }
@@ -41,10 +41,30 @@ select option { background: var(--fondo-2); }
 .boton:hover { color: #14100d; background: color-mix(in srgb, var(--acento) 82%, white); }
 .mas { display: flex; margin: 48px auto 0; }
 
+/* Top 10: se abre con el mural de todo lo visto en el año y después van los puestos, alternando lado */
+.mural { position: relative; display: grid; align-content: center; justify-items: center; gap: 24px; min-height: min(72vh, 620px); margin: calc(-1 * clamp(28px, 5vw, 64px)) calc(50% - 50vw) 0; padding: 40px var(--borde); text-align: center; overflow: hidden; isolation: isolate; }
+.mural-posters { position: absolute; inset: 0; z-index: -1; display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 4px; align-content: start; opacity: .3; mask-image: linear-gradient(#000 55%, transparent); }
+.mural-posters img { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; }
+.mural::after { content: ""; position: absolute; inset: 0; z-index: -1; background: radial-gradient(closest-side, color-mix(in srgb, var(--fondo) 78%, transparent), transparent); }
+.mural h1 { margin: 0; max-width: 20ch; font-size: clamp(26px, 3.6vw, 48px); }
+.mural b { display: block; font-weight: 400; font-size: clamp(88px, 14vw, 190px); line-height: 1.05; color: var(--acento); }
+.mural p { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 28px; }
+.mural a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; }
+.top10 ol { max-width: 1040px; margin: 0 auto; }
+.top10 li { display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: clamp(32px, 6vw, 88px); align-items: center; padding-block: clamp(40px, 5vw, 72px); }
+.top10 li + li { border-top: 1px solid var(--linea); }
+.top10 li:nth-child(even) { grid-template-columns: minmax(0, 1fr) 340px; }
+.top10 li:nth-child(even) > :first-child { order: 1; }
+.puesto { display: flex; align-items: center; gap: 24px; font: 400 clamp(52px, 6vw, 84px)/1 var(--f-titulo), sans-serif; color: var(--acento); margin-bottom: 20px; }
+.puesto::after { content: ""; flex: 1; height: 1px; background: currentColor; opacity: .5; }
+.top10 h2 { font-size: clamp(28px, 3vw, 40px); margin-bottom: 4px; }
+.top10 h2 a { text-decoration: none; }
+.cita { margin-top: 18px; font-size: 20px; max-width: 56ch; white-space: pre-line; overflow-wrap: anywhere; }
+
 /* Portada: las entradas colgadas a distinta altura */
 .portada { display: grid; gap: clamp(28px, 4vw, 48px); }
 .portada-texto { display: grid; grid-template-rows: 1fr auto; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 0 48px; align-items: end; }
-.portada-texto h1 { grid-row: span 2; margin: 0; }
+.portada-texto h2 { grid-row: span 2; margin: 0; font: 400 clamp(26px, 3.6vw, 50px)/1.15 var(--f-titulo), sans-serif; text-wrap: balance; }
 .portada-texto p { max-width: 40ch; }
 .portada-texto .boton { justify-self: start; margin-top: 18px; }
 .tira { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: clamp(10px, 1.5vw, 24px); padding-bottom: 44px; }
@@ -77,9 +97,6 @@ blockquote { font-size: clamp(22px, 2.5vw, 36px); line-height: 1.28; font-weight
 .opinion-lista .estrellas { vertical-align: -1px; }
 .opinion-lista p { color: var(--suave); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 
-.podio { display: grid; grid-template-columns: 1.5fr repeat(4, minmax(0, 1fr)); gap: 28px 24px; align-items: end; }
-.podio li:first-child .ficha-nombre { font-size: 26px; }
-.podio li:first-child .poster { height: auto; }
 .favoritas { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 32px; }
 .favoritas ul { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
 
@@ -166,6 +183,11 @@ blockquote { font-size: clamp(22px, 2.5vw, 36px); line-height: 1.28; font-weight
   body { font-size: 17px; }
   .cabecera { padding-block: 10px; }
   .cabecera nav { flex: 1 0 100%; margin: 0; justify-content: space-between; gap: 8px; }
+  .mural-posters { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .mural-posters img:nth-child(n + 31) { display: none; }
+  .top10 li, .top10 li:nth-child(even) { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .top10 li:nth-child(even) > :first-child { order: 0; }
+  .top10 .marco { width: 62vw; }
   .portada-texto { grid-template-columns: minmax(0, 1fr); gap: 16px; }
   .portada-texto .boton { margin-top: 0; }
   .tira { grid-template-columns: repeat(6, 42vw); overflow-x: auto; margin-inline: calc(-1 * var(--borde)); padding: 12px var(--borde) 36px; scroll-snap-type: x proximity; scroll-padding: var(--borde); }
@@ -174,8 +196,6 @@ blockquote { font-size: clamp(22px, 2.5vw, 36px); line-height: 1.28; font-weight
   .rejilla, .rejilla.corta { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 14px; }
   .opinion-grande { grid-template-columns: minmax(0, 1fr); gap: 20px; }
   .opinion-grande .poster { width: 150px; }
-  .podio { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 14px; align-items: start; }
-  .podio li:first-child { grid-column: 1 / -1; }
   .favoritas { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .favoritas ul { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 14px; }
   .filtros { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }

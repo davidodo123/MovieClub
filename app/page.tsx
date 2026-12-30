@@ -4,6 +4,7 @@ import { Estrellas } from "@/components/Estrellas";
 import { Ficha } from "@/components/Ficha";
 import { Inclinado } from "@/components/Inclinado";
 import { Poster } from "@/components/Poster";
+import { Top10 } from "@/components/Top10";
 import { FAVORITAS, diario, entradaDe, entradas, fecha, getPelis, tops } from "@/lib/datos";
 
 export const revalidate = 3600;
@@ -16,14 +17,15 @@ export default async function Inicio() {
   const conReview = registros.filter((r) => r.v.review);
   const [primera, ...otras] = conReview.slice(0, 5);
   const ultima = entradas[0];
-  const topAnio = tops[0];
   const favoritas = FAVORITAS.flatMap((s) => porSlug.get(s) ?? []);
 
   return (
     <>
-      <section className="portada">
+      <Top10 top={tops[0]} pelis={pelis} />
+
+      <section className="portada" id="entradas">
         <div className="portada-texto">
-          <h1>{pelis.length} pelis vistas. De {entradas.length} guardo la entrada.</h1>
+          <h2>{pelis.length} pelis vistas. De {entradas.length} guardo la entrada.</h2>
           <p>
             La más reciente es del {fecha(ultima.fecha)}: {ultima.cine}, sala {ultima.sala}, butaca {Number(ultima.butaca)}.
           </p>
@@ -74,15 +76,6 @@ export default async function Inicio() {
           </ul>
         </section>
       )}
-
-      <section>
-        <div className="titular"><h2>{topAnio.nombre}</h2><Link href={`/tops/${topAnio.slug}`}>Los {topAnio.pelis.length} puestos</Link></div>
-        <ol className="podio">
-          {topAnio.pelis.slice(0, 5).map((x, i) => (
-            <li key={x.slug}><Ficha puesto={i + 1} ancho={i ? undefined : "(max-width: 640px) 92vw, 360px"} p={{ ...x, nota: porSlug.get(x.slug)?.nota ?? null, poster: porSlug.get(x.slug)?.poster ?? x.poster, entrada: entradaDe(x.slug)?.id }} /></li>
-          ))}
-        </ol>
-      </section>
 
       <section className="favoritas">
         <h2>Las de siempre</h2>
