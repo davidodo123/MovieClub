@@ -1,0 +1,38 @@
+/* eslint-disable @next/next/no-img-element */
+import type { Metadata } from "next";
+import Link from "next/link";
+import { Estrellas } from "@/components/Estrellas";
+import { entradas, fecha, getPelis } from "@/lib/datos";
+
+export const revalidate = 3600;
+export const metadata: Metadata = { title: "En el cine", description: "Las entradas de las pelis que he visto en el cine." };
+
+export default async function Cine() {
+  const porSlug = new Map((await getPelis()).map((p) => [p.slug, p]));
+  const anios = [...new Set(entradas.map((e) => e.fecha.slice(0, 4)))];
+  return (
+    <>
+      <h1>En el cine</h1>
+      <p className="entradilla">Una entrada por cada peli. Entra en cualquiera para darle la vuelta y ver la sesión.</p>
+      {anios.map((a) => (
+        <section key={a} className="anio">
+          <h2>{a}</h2>
+          <ul className="taquilla">
+            {entradas.filter((e) => e.fecha.startsWith(a)).map((e) => {
+              const p = porSlug.get(e.peli!);
+              return (
+                <li key={e.id}>
+                  <Link href={`/peli/${e.peli}`}>
+                    <img src={`/entradas/${e.id}-anverso.webp`} alt="" width={720} height={1440} loading="lazy" />
+                    <span className="ficha-nombre">{p?.nombre}</span>
+                    <span className="ficha-pie">{fecha(e.fecha, { day: "numeric", month: "long" })} <Estrellas nota={p?.nota ?? null} alto={13} /></span>
+                  </Link>
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      ))}
+    </>
+  );
+}

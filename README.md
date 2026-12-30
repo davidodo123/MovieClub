@@ -1,0 +1,21 @@
+# Davidodo, diario de cine
+
+Next.js. Los datos salen de Letterboxd y de la carpeta "Tickets de cine".
+
+## Se actualiza sola
+
+La web lee el RSS de Letterboxd cada hora: lo que registres (nota, review, fecha) aparece sin desplegar.
+
+## A mano, y luego desplegar
+
+- **Entradas nuevas:** guarda anverso y reverso en `Escritorio/Tickets de cine` y ejecuta `npm run entradas`. El nombre del archivo tiene que ser el título de Letterboxd. Después completa hora, cine, sala y butaca en `data/entradas.json`.
+- **Tops, likes y fichas completas:** exporta tus datos en Letterboxd (Settings, Data) y ejecuta `npm run letterboxd -- "C:/ruta/al/export.zip"`. Las listas que salen están en `LISTAS`, en `scripts/letterboxd.mjs`.
+
+## Desarrollo
+
+    npm install
+    npm run dev
+
+## Vercel
+
+Importa el repositorio; no hay que configurar nada. `TMDB_API_KEY` es opcional: añade sinopsis y reparto en español a las pelis nuevas del RSS.

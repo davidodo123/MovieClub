@@ -1,0 +1,142 @@
+[
+ {
+  "id": "dune-part-three",
+  "peli": "dune-part-three-2026",
+  "fecha": "2026-12-20",
+  "hora": "18:30",
+  "cine": "Kinepolis Pulianas",
+  "sala": "15",
+  "butaca": "14",
+  "color": "#b9b6b2"
+ },
+ {
+  "id": "the-hunger-games-sunrise-on-the-reaping",
+  "peli": "the-hunger-games-sunrise-on-the-reaping-2026",
+  "fecha": "2026-12-20",
+  "hora": "18:30",
+  "cine": "Kinepolis Pulianas",
+  "sala": "15",
+  "butaca": "14",
+  "color": "#f4b677"
+ },
+ {
+  "id": "avengers-doomsday",
+  "peli": "avengers-doomsday-2026",
+  "fecha": "2026-12-18",
+  "hora": "19:05",
+  "cine": "Kinepolis Nevada",
+  "sala": "5",
+  "butaca": "08",
+  "color": "#cdb49e"
+ },
+ {
+  "id": "la-bola-negra",
+  "peli": "la-bola-negra-2026",
+  "fecha": "2026-09-30",
+  "hora": "22:05",
+  "cine": "Kinepolis Pulianas",
+  "sala": "12",
+  "butaca": "19",
+  "color": "#e58687"
+ },
+ {
+  "id": "spider-man-brand-new-day",
+  "peli": "spider-man-brand-new-day-2026",
+  "fecha": "2026-07-29",
+  "hora": "16:00",
+  "cine": "Kinepolis Pulianas",
+  "sala": "12",
+  "butaca": "12",
+  "color": "#e1a08a"
+ },
+ {
+  "id": "akira",
+  "peli": "akira-1988",
+  "fecha": "2026-07-08",
+  "hora": "20:40",
+  "cine": "Kinepolis Pulianas",
+  "sala": "15",
+  "butaca": "19",
+  "color": "#f67975"
+ },
+ {
+  "id": "avatar-fire-and-ash",
+  "peli": "avatar-fire-and-ash-2025",
+  "fecha": "2025-12-19",
+  "hora": "19:00",
+  "cine": "Kinepolis Pulianas",
+  "sala": "4",
+  "butaca": "19",
+  "color": "#e3a188"
+ },
+ {
+  "id": "wicked-for-good",
+  "peli": "wicked-for-good-2025",
+  "fecha": "2025-11-21",
+  "hora": "20:40",
+  "cine": "Kinepolis Pulianas",
+  "sala": "9",
+  "butaca": "14",
+  "color": "#f6759b"
+ },
+ {
+  "id": "chainsaw-man-the-movie-reze-arc",
+  "peli": "chainsaw-man-the-movie-reze-arc-2025",
+  "fecha": "2025-11-03",
+  "hora": "19:00",
+  "cine": "Kinepolis Pulianas",
+  "sala": "11",
+  "butaca": "17",
+  "color": "#9ac0d2"
+ },
+ {
+  "id": "demon-slayer-kimetsu-no-yaiba-infinity-castle",
+  "peli": "demon-slayer-kimetsu-no-yaiba-infinity-castle-2025",
+  "fecha": "2025-09-12",
+  "hora": "20:40",
+  "cine": "Kinepolis Pulianas",
+  "sala": "13",
+  "butaca": "21",
+  "color": "#7597f6"
+ },
+ {
+  "id": "demon-slayer-kimetsu-no-yaiba-to-the-swordsmith-village",
+  "peli": "demon-slayer-kimetsu-no-yaiba-to-the-swordsmith-village-2023",
+  "fecha": "2023-03-02",
+  "hora": "20:00",
+  "cine": "Kinepolis Pulianas",
+  "sala": "7",
+  "butaca": "8",
+  "color": "#90c7db"
+ },
+ {
+  "id": "jujutsu-kaisen-0",
+  "peli": "jujutsu-kaisen-0-2021",
+  "fecha": "2022-05-26",
+  "hora": "20:00",
+  "cine": "Kinepolis Pulianas",
+  "sala": "12",
+  "butaca": "16",
+  "color": "#f67597"
+ },
+ {
+  "id": "doctor-strange-in-the-multiverse-of-madness",
+  "peli": "doctor-strange-in-the-multiverse-of-madness-2022",
+  "fecha": "2022-05-07",
+  "hora": "16:10",
+  "cine": "Kinepolis Pulianas",
+  "sala": "12",
+  "butaca": "16",
+  "color": "#f67675"
+ },
+ {
+  "id": "spider-man-no-way-home",
+  "peli": "spider-man-no-way-home-2021",
+  "fecha": "2021-12-21",
+  "hora": "19:10",
+  "cine": "Kinepolis Pulianas",
+  "sala": "3",
+  "butaca": "16",
+  "color": "#75bff6"
+ }
+]
