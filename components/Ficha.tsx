@@ -4,10 +4,10 @@ import { Poster } from "./Poster";
 
 export type Mini = { slug: string; nombre: string; anio: number; nota: number | null; poster: string | null; cine?: boolean };
 
-export function Ficha({ p, nota = true, puesto }: { p: Mini; nota?: boolean; puesto?: number }) {
+export function Ficha({ p, nota = true, puesto, ancho }: { p: Mini; nota?: boolean; puesto?: number; ancho?: string }) {
   return (
     <Link className="ficha" href={`/peli/${p.slug}`} prefetch={false}>
-      <Poster src={p.poster} alt={p.poster ? "" : p.nombre} />
+      <Poster src={p.poster} alt={p.poster ? "" : p.nombre} ancho={ancho} />
       <span className="ficha-nombre">{puesto && <b>{puesto}</b>} {p.nombre}</span>
       <span className="ficha-pie">
         {p.anio} {nota && <Estrellas nota={p.nota} alto={13} />}

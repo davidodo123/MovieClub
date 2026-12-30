@@ -54,7 +54,7 @@ export default async function Inicio() {
       {primera && (
         <section className="opiniones">
           <article className="opinion-grande">
-            <Link href={`/peli/${primera.peli.slug}`}><Poster src={primera.peli.poster} alt={`Póster de ${primera.peli.nombre}`} /></Link>
+            <Link href={`/peli/${primera.peli.slug}`}><Poster src={primera.peli.poster} alt={`Póster de ${primera.peli.nombre}`} ancho="(max-width: 640px) 150px, 250px" /></Link>
             <div>
               <h2>Última review</h2>
               <blockquote>{primera.v.review}</blockquote>
@@ -78,7 +78,7 @@ export default async function Inicio() {
         <div className="titular"><h2>{topAnio.nombre}</h2><Link href={`/tops/${topAnio.slug}`}>Los {topAnio.pelis.length} puestos</Link></div>
         <ol className="podio">
           {topAnio.pelis.slice(0, 5).map((x, i) => (
-            <li key={x.slug}><Ficha puesto={i + 1} p={{ ...x, nota: porSlug.get(x.slug)?.nota ?? null, poster: porSlug.get(x.slug)?.poster ?? x.poster }} /></li>
+            <li key={x.slug}><Ficha puesto={i + 1} ancho={i ? undefined : "(max-width: 640px) 92vw, 360px"} p={{ ...x, nota: porSlug.get(x.slug)?.nota ?? null, poster: porSlug.get(x.slug)?.poster ?? x.poster }} /></li>
           ))}
         </ol>
       </section>

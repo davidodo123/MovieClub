@@ -44,7 +44,7 @@ export default async function PeliPagina({ params }: Props) {
   return (
     <article className="peli" style={e && ({ "--acento": e.color } as CSSProperties)}>
       <header className="peli-cabeza">
-        <Poster src={p.poster} alt={`Póster de ${p.nombre}`} prioridad />
+        <Poster src={p.poster} alt={`Póster de ${p.nombre}`} prioridad ancho="(max-width: 640px) 58vw, 380px" />
         <div>
           <h1>{p.nombre}</h1>
           {p.titulo && <p className="subtitulo">{p.titulo}</p>}

@@ -81,8 +81,7 @@ blockquote { font-size: clamp(22px, 2.5vw, 36px); line-height: 1.28; font-weight
 .opinion-lista .estrellas { vertical-align: -1px; }
 .opinion-lista p { color: var(--suave); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 
-.podio { display: grid; grid-template-columns: 2.1fr 1fr 1fr; grid-template-rows: auto auto; gap: 28px 24px; }
-.podio li:first-child { grid-row: span 2; }
+.podio { display: grid; grid-template-columns: 1.5fr repeat(4, minmax(0, 1fr)); gap: 28px 24px; align-items: end; }
 .podio li:first-child .ficha-nombre { font-size: 26px; }
 .podio li:first-child .poster { height: auto; }
 .favoritas { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 32px; }
@@ -178,7 +177,7 @@ blockquote { font-size: clamp(22px, 2.5vw, 36px); line-height: 1.28; font-weight
   .rejilla, .rejilla.corta { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 14px; }
   .opinion-grande { grid-template-columns: minmax(0, 1fr); gap: 20px; }
   .opinion-grande .poster { width: 150px; }
-  .podio { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 14px; }
+  .podio { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 14px; align-items: start; }
   .podio li:first-child { grid-column: 1 / -1; }
   .favoritas { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .favoritas ul { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 14px; }
