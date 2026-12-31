@@ -256,7 +256,7 @@
   "url": "https://boxd.it/29Pq",
   "visionados": [],
   "anio": 1994,
-  "nota": 5,
+  "nota": 4.5,
   "like": false
  },
  {
@@ -2037,7 +2037,7 @@
    }
   ],
   "anio": 2019,
-  "nota": 5,
+  "nota": 4.5,
   "like": true
  },
  {
@@ -2878,7 +2878,7 @@
    }
   ],
   "anio": 2004,
-  "nota": 5,
+  "nota": 4,
   "like": true
  },
  {
@@ -7908,7 +7908,7 @@
   "url": "https://boxd.it/201Q",
   "visionados": [],
   "anio": 1994,
-  "nota": 5,
+  "nota": 4.5,
   "like": false
  },
  {
@@ -7999,7 +7999,7 @@
   "url": "https://boxd.it/ie6C",
   "visionados": [],
   "anio": 2018,
-  "nota": 5,
+  "nota": 4.5,
   "like": true
  },
  {
@@ -13551,7 +13551,7 @@
   "sinopsis": "A man lives alone in a block of flats. He may not be able to put a finger on it, but he is lonely. All this changes, though, when the odd growth he has been ignoring on his side turns out to be something alive and becomes conscious.",
   "idioma": "es",
   "tmdb": 153532,
-  "slug": "benigni-2010",
+  "slug": "benigni-2009",
   "nombre": "Benigni",
   "url": "https://boxd.it/4PAQ",
   "visionados": [
@@ -13562,7 +13562,7 @@
     "review": "Como se te ocurre la idea de hacer esto bro"
    }
   ],
-  "anio": 2010,
+  "anio": 2009,
   "nota": 2,
   "like": false
  },
@@ -20599,7 +20599,7 @@
     "fecha": "2026-03-29",
     "nota": 5,
     "repetida": false,
-    "review": "👎"
+    "review": "👎\r\nMi nueva personalidad del año. No tengo palabras suficientes para describir mi duo favorito, que carismaticco sale Ryan Goslyng. Tiene de las mejores banda sonoras del año ademas de la fotografia y Sign of the Times. Es increible como consiguen hacer una conecxion tan funcional entra un humano y una piedra. Tiene el toque perfecto de comedia, lo que mas me ha gustado. El detalle de los beatles top.\r\n“Usually you not stupid. Why stupid, question?”"
    }
   ],
   "anio": 2026,
@@ -20673,7 +20673,7 @@
    }
   ],
   "anio": 2015,
-  "nota": 5,
+  "nota": 4.5,
   "like": true
  },
  {
@@ -21652,7 +21652,7 @@
     "fecha": "2026-06-09",
     "nota": 4.5,
     "repetida": false,
-    "review": null
+    "review": "Me encanta como no muestran a Pirate Clark hasta el final, el suspense y terror que da la office room, tan inversiva y caotica. Las pinceladas de los demas backrooms me encantan. Lo mejor de la peli ha sido las grabaciones desde la camara de video donde da un terror al estar en primera persona, te siente encerrado en un rectangulo donde solo puedes mirar, la mala calidad le da su toque."
    }
   ],
   "anio": 2026,
@@ -22873,9 +22873,9 @@
    },
    {
     "fecha": "2026-07-29",
-    "nota": 5,
+    "nota": 4.5,
     "repetida": false,
-    "review": "Escuchar eoO me ha sentado mal"
+    "review": "Fanatico de Spiderman hasta la muerte brr\r\nNo puedo no emociarme ver a spidey con estas asombrosas escenas de balanceo. Toque callejero con un duo como The Punisher y con la premisa de No Way Home diooosssss no podria no estar no emocionado. Encima me pones a Sadie Sink COMO JEAN GREY Y A FLORENCE PUGH EN LA MISMA PELI PERO QUE ME DICEEEEES. Me gusta muchk el rollo comiquero recreando paneles de las primeras peleas de Spiderman y la evolucion mental que ha tenido viviendo solo, viendo el amor de su vida y su mejor amigo que no saben quien es…\r\nEl traje, sin palabras, las peleas, sin palabras, solo tengo palabras para lo personal que ha sido esta peli para mi y el futuro que le depare. \r\n\r\nEscuchar eoO me ha sentado mal.\r\n\r\n“A veces Spider-Man tiene que hacer lo difícil, aunque le rompa el corazón a Peter Parker.”"
    }
   ],
   "anio": 2026,
@@ -24382,7 +24382,7 @@
     "fecha": "2026-10-01",
     "nota": 4.5,
     "repetida": false,
-    "review": null
+    "review": "Este año tuve el orgullo de conocer a guitarrica con su musica, me cambio la perspectiva del ritmo que toma la musica española y a los que inspira. Igualmente ha sido espectacular su actuacion e interpretación como actor y musico, la direccion de los javis, la fotografía, LA FOTOGRAFÍA DIOS MIO. Ver la sierra nevada tan espectacular, brillante y hermosa con Judeline mientras recitaba poemas y ver a Milo, que lo veia quejandose de su vida en tiktok, como brillaba e interpretaba a un personaje que se representa como un Lorca. Orgulloso de que salga de nuestro pais y que influya en el futuro.\r\n\r\n“Pero no me ha dado tiempo a vivir. Déjame volver, por favor”\r\n\r\n“Siento que ninguna de las horas me ha pertenecido porque no las he vivido“"
    }
   ],
   "anio": 2026,
@@ -27168,7 +27168,7 @@
     "fecha": "2026-12-28",
     "nota": 3,
     "repetida": false,
-    "review": "Me gusta porque es rara.\nLos Harkonnen son pura comedia y los escudos to raros, se fumo algo David Lynch para hacer esta peli y la intro lol"
+    "review": "Me gusta porque es rara.\r\nLos Harkonnen son pura comedia y los escudos to raros, se fumo algo David Lynch para hacer esta peli y la intro lol"
    }
   ],
   "anio": 1984,
@@ -27451,12 +27451,7 @@
   "revisada": true
  },
  {
-  "slug": "if-i-go-will-they-miss-me-2026",
-  "nombre": "If I Go Will They Miss Me",
   "titulo": null,
-  "anio": 2026,
-  "nota": 4.5,
-  "like": true,
   "director": "Walter Thompson-Hernández",
   "reparto": [
    "J. Alphonse Nicholson",
@@ -27477,7 +27472,12 @@
   "sinopsis": "A poetic, emotionally expansive father-son story about Black family, grace, imagination, and the hope that love can transform even the most fragile relationships into something more healing and beautiful.",
   "idioma": "en",
   "tmdb": 1596248,
-  "url": "https://letterboxd.com/davidodo/film/if-i-go-will-they-miss-me-2026/",
+  "slug": "if-i-go-will-they-miss-me-2026",
+  "nombre": "If I Go Will They Miss Me",
+  "anio": 2026,
+  "nota": 4.5,
+  "like": true,
+  "url": "https://boxd.it/ZsF8",
   "visionados": [
    {
     "fecha": "2026-12-30",
@@ -27489,12 +27489,7 @@
   "revisada": true
  },
  {
-  "slug": "olivia-rodrigo-driving-home-2-u-a-sour-film-2022",
-  "nombre": "OLIVIA RODRIGO: driving home 2 u (a SOUR film)",
   "titulo": null,
-  "anio": 2022,
-  "nota": null,
-  "like": true,
   "director": "Stacey Lee",
   "reparto": [
    "Olivia Rodrigo",
@@ -27516,7 +27511,12 @@
   "sinopsis": "Grammy® winner singer-songwriter Olivia Rodrigo takes a familiar road trip from Salt Lake City, where she began writing her debut album “SOUR,” to Los Angeles. Along the way, Rodrigo recounts the memories of writing and creating her record-breaking debut album and shares her feelings as a young woman navigating a specific time in her life. Through new live arrangements of her songs, intimate interviews and never-before-seen footage from the making of the album, audiences will follow Olivia along on a cinematic journey exploring the story of “SOUR.”",
   "idioma": "en",
   "tmdb": 939790,
-  "url": "https://letterboxd.com/davidodo/film/olivia-rodrigo-driving-home-2-u-a-sour-film/",
+  "slug": "olivia-rodrigo-driving-home-2-u-a-sour-film-2022",
+  "nombre": "OLIVIA RODRIGO: driving home 2 u (a SOUR film)",
+  "anio": 2022,
+  "nota": null,
+  "like": true,
+  "url": "https://boxd.it/zrig",
   "visionados": [
    {
     "fecha": "2026-12-31",
@@ -27528,12 +27528,7 @@
   "revisada": true
  },
  {
-  "slug": "olivia-rodrigo-guts-world-tour-2024",
-  "nombre": "Olivia Rodrigo: GUTS World Tour",
   "titulo": null,
-  "anio": 2024,
-  "nota": null,
-  "like": true,
   "director": "James B. Merryman",
   "reparto": [
    "Olivia Rodrigo",
@@ -27554,7 +27549,12 @@
   "sinopsis": "At a sold-out concert in her hometown of LA, Olivia Rodrigo pours her heart into an electrifying night of chart-topping hits and pop-rock power ballads.",
   "idioma": "en",
   "tmdb": 1365141,
-  "url": "https://letterboxd.com/davidodo/film/olivia-rodrigo-guts-world-tour/",
+  "slug": "olivia-rodrigo-guts-world-tour-2024",
+  "nombre": "Olivia Rodrigo: GUTS World Tour",
+  "anio": 2024,
+  "nota": null,
+  "like": true,
+  "url": "https://boxd.it/QyZK",
   "visionados": [
    {
     "fecha": "2026-12-31",
