@@ -233,11 +233,11 @@
   "id": "scary-movie",
   "peli": "scary-movie-2026",
   "fecha": "2026-06-09",
-  "hora": "21:30",
+  "hora": "16:40",
   "cine": null,
   "sala": null,
   "butaca": null,
-  "color": "#f6ec75"
+  "color": "#f67775"
  },
  {
   "id": "the-drama",
