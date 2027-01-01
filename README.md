@@ -13,6 +13,8 @@ El RSS solo trae las 10 últimas pelis, así que GitHub las guarda cada día en 
 - **Entradas nuevas:** hazlas en `/crear-entrada` (`public/crear-entrada.html`), guarda anverso y reverso en `Escritorio/Tickets de cine` y ejecuta `npm run entradas`. El nombre del archivo tiene que ser el título de Letterboxd. Después completa hora, cine, sala y butaca en `data/entradas.json`.
 - **Tops, likes y fichas completas:** exporta tus datos en Letterboxd (Settings, Data) y ejecuta `npm run letterboxd -- "C:/ruta/al/export.zip"`. Las listas que salen están en `LISTAS`, en `scripts/letterboxd.mjs`.
 
+- **Pósters elegidos en Letterboxd:** el export no los trae. Abre la lista en Chrome, baja hasta el final, guárdala con Ctrl+S ("Página web completa") y ejecuta `npm run posters -- "C:/ruta/Mi lista.html"`. También actualiza el orden de la lista. Quedan en `data/posters.json`, aparte del export y del guardado diario.
+
 ## Desarrollo
 
     npm install

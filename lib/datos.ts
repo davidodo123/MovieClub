@@ -1,6 +1,7 @@
 import { cache } from "react";
 import pelisBase from "@/data/pelis.json";
 import entradasBase from "@/data/entradas.json";
+import postersBase from "@/data/posters.json";
 import topsBase from "@/data/tops.json";
 import { leerRss, mezclar } from "./util.mjs";
 
@@ -24,7 +25,10 @@ export type Top = {
 };
 
 export const entradas = entradasBase as Entrada[];
-export const tops = topsBase as Top[];
+// Pósters que has elegido en Letterboxd: mandan sobre los que traen el RSS y el export.
+const posters = postersBase as Record<string, string>;
+const conPoster = <T extends { slug: string; poster: string | null }>(p: T): T => ({ ...p, poster: posters[p.slug] ?? p.poster });
+export const tops = (topsBase as Top[]).map((t) => ({ ...t, pelis: t.pelis.map(conPoster) }));
 export const FAVORITAS = ["the-perks-of-being-a-wallflower-2012", "fantastic-mr-fox-2009", "babylon-2022", "past-lives-2023"];
 
 /** Tus pelis del export más lo que hayas registrado después en Letterboxd. */
@@ -33,10 +37,10 @@ export const getPelis = cache(async (): Promise<Peli[]> => {
   try {
     const r = await fetch(`${PERFIL}rss/`, { next: { revalidate: 3600 }, signal: AbortSignal.timeout(8000) });
     if (!r.ok) throw new Error(`RSS ${r.status}`);
-    return mezclar(base, leerRss(await r.text()));
+    return mezclar(base, leerRss(await r.text())).map(conPoster);
   } catch (e) {
     console.warn("Letterboxd no responde, uso los datos guardados:", (e as Error).message);
-    return base;
+    return base.map(conPoster);
   }
 });
 

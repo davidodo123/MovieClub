@@ -6,6 +6,13 @@
   "url": "https://boxd.it/SpDlu",
   "pelis": [
    {
+    "nombre": "You Can See Everything",
+    "anio": 2026,
+    "slug": "you-can-see-everything-2026",
+    "url": "https://letterboxd.com/film/you-can-see-everything/",
+    "poster": null
+   },
+   {
     "nombre": "Dune: Part Three",
     "anio": 2026,
     "slug": "dune-part-three-2026",

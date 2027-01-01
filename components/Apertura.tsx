@@ -35,7 +35,10 @@ export function Apertura({ posters, elegidas }: Props) {
     const grandes = elegidas.map((x) => cargar(x.src)); // las diez acaban en grande y necesitan más resolución
     const quedan = new Set(elegidas.map((x) => x.i));
     const poster = (foto: HTMLImageElement, x: number, y: number, ancho: number) => {
-      if (foto.naturalWidth && ancho > 1) g.drawImage(foto, x - ancho / 2, y - ancho * 0.75, ancho, ancho * 1.5);
+      const { naturalWidth: fw, naturalHeight: fh } = foto;
+      if (!fw || ancho <= 1) return;
+      const rw = Math.min(fw, fh / 1.5), rh = rw * 1.5; // los que no son 2:3 se recortan, no se estiran
+      g.drawImage(foto, (fw - rw) / 2, (fh - rh) / 2, rw, rh, x - ancho / 2, y - ancho * 0.75, ancho, ancho * 1.5);
     };
 
     const pintar = (ahora: number) => {
