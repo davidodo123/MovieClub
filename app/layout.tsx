@@ -1,3 +1,4 @@
+import { Analytics } from "@vercel/analytics/next";
 import type { Metadata, Viewport } from "next";
 import { Instrument_Sans } from "next/font/google";
 import Link from "next/link";
@@ -37,6 +38,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             <p className="legal">Fichas y pósters de TMDB y Letterboxd. This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
           </div>
         </footer>
+        <Analytics />
       </body>
     </html>
   );
