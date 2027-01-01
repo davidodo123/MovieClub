@@ -25,7 +25,7 @@ export type Top = {
 };
 
 export const entradas = entradasBase as Entrada[];
-// Pósters que has elegido en Letterboxd: mandan sobre los que traen el RSS y el export.
+// Pósters que se ven en tu Letterboxd: mandan sobre los que traen el RSS y el export.
 const posters = postersBase as Record<string, string>;
 const conPoster = <T extends { slug: string; poster: string | null }>(p: T): T => ({ ...p, poster: posters[p.slug] ?? p.poster });
 export const tops = (topsBase as Top[]).map((t) => ({ ...t, pelis: t.pelis.map(conPoster) }));

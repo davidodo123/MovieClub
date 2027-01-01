@@ -1,4 +1,4 @@
-// Pone en la web los pósters que has elegido en Letterboxd, y el orden de la lista si es una de las de Tops.
+// Pone en la web los pósters que se ven en tu Letterboxd, los hayas cambiado o no, y el orden de la lista si es una de las de Tops.
 // El export no los trae: abre la lista en Chrome, baja hasta el final y guárdala con Ctrl+S, "Página web completa".
 // Uso: npm run posters -- "C:/ruta/Mi lista.html"   (vale pasar varias)
 import { readFileSync, writeFileSync } from "node:fs";
@@ -8,10 +8,10 @@ const leer = (n) => JSON.parse(readFileSync(new URL(`../data/${n}.json`, import.
 const guardar = (n, x) => writeFileSync(new URL(`../data/${n}.json`, import.meta.url), JSON.stringify(x, null, 1));
 const pelis = leer("pelis"), tops = leer("tops"), posters = leer("posters");
 
-/** El póster elegido en grande: de TMDB si viene de allí, y si es de los antiguos, de Letterboxd. */
+/** El póster que se ve en la página, en grande: de TMDB si es uno elegido que viene de allí, y si no, de Letterboxd. */
 function posterDe(x) {
-  const url = x.match(/srcset="(https:\/\/a\.ltrbxd\.com\/resized\/alternative-poster\/[^" ]+)/)?.[1];
-  const tmdb = url?.match(/\/([A-Za-z0-9]{20,})-0-/)?.[1];
+  const url = x.match(/srcset="(https:\/\/a\.ltrbxd\.com\/resized\/[^" ]+-crop\.jpg[^" ]*)/)?.[1];
+  const tmdb = url?.match(/\/alternative-poster\/.*\/([A-Za-z0-9]{20,})-0-/)?.[1];
   return tmdb ? `https://image.tmdb.org/t/p/w500/${tmdb}.jpg` : url?.replace(/-0-\d+-0-\d+-crop/, "-0-600-0-900-crop");
 }
 
@@ -31,15 +31,12 @@ for (const archivo of process.argv.slice(2)) {
     const [, nombre, anio] = texto(x.match(/data-item-name="([^"]+)"/)?.[1] ?? "").match(/^(.*) \((\d{4})\)$/) ?? [];
     const slug = nombre && slugDe(nombre, anio, x.match(/"uid":"film:(\d+)"/)?.[1]);
     return slug ? [{ slug, nombre, anio: Number(anio), enlace: x.match(/data-item-link="([^"]+)"/)[1],
-      elegido: x.includes('"preferredAlternativePosterId"'), poster: posterDe(x) }] : [];
+      poster: posterDe(x) }] : [];
   });
   if (!lista.length) throw new Error(`No veo ninguna peli en ${archivo}`);
-  const sinCargar = lista.filter((x) => x.elegido && !x.poster);
-  for (const x of lista) {
-    if (x.poster) posters[x.slug] = x.poster;
-    else if (!x.elegido) delete posters[x.slug];
-  }
-  console.log(`${lista.length} pelis, ${lista.filter((x) => x.poster).length} con póster elegido.`);
+  const sinCargar = lista.filter((x) => !x.poster);
+  for (const x of lista) if (x.poster) posters[x.slug] = x.poster;
+  console.log(`${lista.length} pelis, ${lista.filter((x) => x.poster).length} con póster.`);
   if (sinCargar.length) console.warn("Sin cargar (baja hasta el final antes de guardar):", sinCargar.map((x) => x.nombre).join(", "));
 
   const nombre = texto(html.match(/<meta property="og:title" content="([^"]+)"/)?.[1] ?? "");
