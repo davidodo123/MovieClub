@@ -27,7 +27,7 @@ export default async function Inicio() {
         <div className="portada-texto">
           <h2>{pelis.length} pelis vistas. De {entradas.length} guardo la entrada.</h2>
           <p>
-            La más reciente es del {fecha(ultima.fecha)}: {ultima.cine}, sala {ultima.sala}, butaca {Number(ultima.butaca)}.
+            La más reciente es del {fecha(ultima.fecha)}.
           </p>
           <Link className="boton" href="/cine">Ver todas las entradas</Link>
         </div>

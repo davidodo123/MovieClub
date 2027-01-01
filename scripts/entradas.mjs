@@ -42,7 +42,7 @@ for (const archivo of anversos) {
   // Color del degradado justo encima del horizonte: tiñe la página de la peli.
   const { data } = await sharp(reverso).extract({ left: 20, top: 2040, width: 30, height: 20 }).resize(1, 1).removeAlpha().raw().toBuffer({ resolveWithObject: true });
   e.color = `#${data.toString("hex")}`;
-  if (!e.hora || !e.cine) console.log(`"${nombre}": completa hora, cine, sala y butaca en data/entradas.json`);
+  if (!e.hora) console.log(`"${nombre}": completa la hora en data/entradas.json`);
 }
 entradas.sort((a, b) => `${b.fecha}${b.hora}`.localeCompare(`${a.fecha}${a.hora}`));
 writeFileSync(DATOS, JSON.stringify(entradas, null, 1));

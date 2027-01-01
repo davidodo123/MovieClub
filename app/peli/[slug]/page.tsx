@@ -77,9 +77,6 @@ export default async function PeliPagina({ params }: Props) {
           {e && (
             <dl className="datos">
               <div><dt>Sesión</dt><dd>{fecha(e.fecha)}{e.hora && `, ${e.hora}`}</dd></div>
-              {e.cine && <div><dt>Cine</dt><dd>{e.cine}</dd></div>}
-              {e.sala && <div><dt>Sala</dt><dd>{e.sala}</dd></div>}
-              {e.butaca && <div><dt>Butaca</dt><dd>{Number(e.butaca)}</dd></div>}
             </dl>
           )}
         </section>
