@@ -10,16 +10,6 @@
   "color": "#b9b6b2"
  },
  {
-  "id": "the-hunger-games-sunrise-on-the-reaping",
-  "peli": "the-hunger-games-sunrise-on-the-reaping-2026",
-  "fecha": "2026-12-20",
-  "hora": "18:30",
-  "cine": "Kinepolis Pulianas",
-  "sala": "15",
-  "butaca": "14",
-  "color": "#f4b677"
- },
- {
   "id": "avengers-doomsday",
   "peli": "avengers-doomsday-2026",
   "fecha": "2026-12-18",
@@ -48,6 +38,16 @@
   "sala": null,
   "butaca": null,
   "color": "#f67579"
+ },
+ {
+  "id": "the-hunger-games-sunrise-on-the-reaping",
+  "peli": "the-hunger-games-sunrise-on-the-reaping-2026",
+  "fecha": "2026-11-20",
+  "hora": "18:30",
+  "cine": "Kinepolis Pulianas",
+  "sala": "15",
+  "butaca": "14",
+  "color": "#f4b677"
  },
  {
   "id": "wild-horse-nine",
