@@ -45,7 +45,7 @@ export default async function PeliPagina({ params }: Props) {
   return (
     <article className="peli" style={e && ({ "--ticket": e.color } as CSSProperties)}>
       <header className="peli-cabeza">
-        <Inclinado><Poster src={p.poster} alt={`Póster de ${p.nombre}`} prioridad ancho="(max-width: 640px) 58vw, 380px" /></Inclinado>
+        <Inclinado><Poster src={p.poster} alt={`Póster de ${p.nombre}`} prioridad ancho="(max-width: 640px) 58vw, (max-width: 1000px) 38vw, 380px" /></Inclinado>
         <div>
           <h1>{p.nombre}</h1>
           {p.titulo && <p className="subtitulo">{p.titulo}</p>}
