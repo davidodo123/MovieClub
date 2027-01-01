@@ -282,7 +282,7 @@
  {
   "id": "project-hail-mary",
   "peli": "project-hail-mary-2026",
-  "fecha": "2026-02-01",
+  "fecha": "2026-03-29",
   "hora": "20:40",
   "cine": null,
   "sala": null,
@@ -320,16 +320,6 @@
   "color": "#b9b6b2"
  },
  {
-  "id": "nosferatu",
-  "peli": "nosferatu-2024",
-  "fecha": "2025-12-30",
-  "hora": "22:20",
-  "cine": null,
-  "sala": null,
-  "butaca": null,
-  "color": "#93b7d9"
- },
- {
   "id": "avatar-fire-and-ash",
   "peli": "avatar-fire-and-ash-2025",
   "fecha": "2025-12-19",
@@ -338,16 +328,6 @@
   "sala": "4",
   "butaca": "19",
   "color": "#e3a188"
- },
- {
-  "id": "kraven-the-hunter",
-  "peli": "kraven-the-hunter-2024",
-  "fecha": "2025-12-13",
-  "hora": "18:40",
-  "cine": null,
-  "sala": null,
-  "butaca": null,
-  "color": "#b9b6b2"
  },
  {
   "id": "wicked-for-good",
@@ -410,6 +390,16 @@
   "color": "#7597f6"
  },
  {
+  "id": "karate-kid-legends",
+  "peli": "karate-kid-legends-2025",
+  "fecha": "2025-09-09",
+  "hora": "16:00",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#f69b75"
+ },
+ {
   "id": "materialists",
   "peli": "materialists-2025",
   "fecha": "2025-08-30",
@@ -430,16 +420,6 @@
   "color": "#b9b6b2"
  },
  {
-  "id": "karate-kid-legends",
-  "peli": "karate-kid-legends-2025",
-  "fecha": "2025-08-10",
-  "hora": "16:00",
-  "cine": null,
-  "sala": null,
-  "butaca": null,
-  "color": "#f69b75"
- },
- {
   "id": "the-fantastic-four-first-steps",
   "peli": "the-fantastic-4-first-steps-2025",
   "fecha": "2025-07-25",
@@ -448,16 +428,6 @@
   "sala": null,
   "butaca": null,
   "color": "#75baf6"
- },
- {
-  "id": "28-days-later",
-  "peli": "28-days-later-2002",
-  "fecha": "2025-07-22",
-  "hora": "22:00",
-  "cine": null,
-  "sala": null,
-  "butaca": null,
-  "color": "#f67575"
  },
  {
   "id": "f1",
@@ -520,6 +490,16 @@
   "color": "#f6b275"
  },
  {
+  "id": "28-days-later",
+  "peli": "28-days-later-2002",
+  "fecha": "2025-05-23",
+  "hora": "22:00",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#f67575"
+ },
+ {
   "id": "sinners",
   "peli": "sinners-2025",
   "fecha": "2025-05-10",
@@ -564,6 +544,26 @@
   "peli": "sonic-the-hedgehog-3-2024",
   "fecha": "2025-01-01",
   "hora": "22:20",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#b9b6b2"
+ },
+ {
+  "id": "nosferatu",
+  "peli": "nosferatu-2024",
+  "fecha": "2024-12-30",
+  "hora": "22:20",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#93b7d9"
+ },
+ {
+  "id": "kraven-the-hunter",
+  "peli": "kraven-the-hunter-2024",
+  "fecha": "2024-12-13",
+  "hora": "18:40",
   "cine": null,
   "sala": null,
   "butaca": null,
