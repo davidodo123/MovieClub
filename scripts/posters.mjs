@@ -8,6 +8,13 @@ const leer = (n) => JSON.parse(readFileSync(new URL(`../data/${n}.json`, import.
 const guardar = (n, x) => writeFileSync(new URL(`../data/${n}.json`, import.meta.url), JSON.stringify(x, null, 1));
 const pelis = leer("pelis"), tops = leer("tops"), posters = leer("posters");
 
+/** El póster elegido en grande: de TMDB si viene de allí, y si es de los antiguos, de Letterboxd. */
+function posterDe(x) {
+  const url = x.match(/srcset="(https:\/\/a\.ltrbxd\.com\/resized\/alternative-poster\/[^" ]+)/)?.[1];
+  const tmdb = url?.match(/\/([A-Za-z0-9]{20,})-0-/)?.[1];
+  return tmdb ? `https://image.tmdb.org/t/p/w500/${tmdb}.jpg` : url?.replace(/-0-\d+-0-\d+-crop/, "-0-600-0-900-crop");
+}
+
 /** Si dos pelis comparten título y año, decide el número de la peli en Letterboxd, que sale en su póster. */
 function slugDe(nombre, anio, id) {
   const base = clave(nombre, anio);
@@ -24,15 +31,15 @@ for (const archivo of process.argv.slice(2)) {
     const [, nombre, anio] = texto(x.match(/data-item-name="([^"]+)"/)?.[1] ?? "").match(/^(.*) \((\d{4})\)$/) ?? [];
     const slug = nombre && slugDe(nombre, anio, x.match(/"uid":"film:(\d+)"/)?.[1]);
     return slug ? [{ slug, nombre, anio: Number(anio), enlace: x.match(/data-item-link="([^"]+)"/)[1],
-      elegido: x.includes('"preferredAlternativePosterId"'), tmdb: x.match(/alternative-poster\/[^" ]*\/([A-Za-z0-9]{20,})-0-/)?.[1] }] : [];
+      elegido: x.includes('"preferredAlternativePosterId"'), poster: posterDe(x) }] : [];
   });
   if (!lista.length) throw new Error(`No veo ninguna peli en ${archivo}`);
-  const sinCargar = lista.filter((x) => x.elegido && !x.tmdb);
+  const sinCargar = lista.filter((x) => x.elegido && !x.poster);
   for (const x of lista) {
-    if (x.tmdb) posters[x.slug] = `https://image.tmdb.org/t/p/w500/${x.tmdb}.jpg`;
+    if (x.poster) posters[x.slug] = x.poster;
     else if (!x.elegido) delete posters[x.slug];
   }
-  console.log(`${lista.length} pelis, ${lista.filter((x) => x.tmdb).length} con póster elegido.`);
+  console.log(`${lista.length} pelis, ${lista.filter((x) => x.poster).length} con póster elegido.`);
   if (sinCargar.length) console.warn("Sin cargar (baja hasta el final antes de guardar):", sinCargar.map((x) => x.nombre).join(", "));
 
   const nombre = texto(html.match(/<meta property="og:title" content="([^"]+)"/)?.[1] ?? "");
