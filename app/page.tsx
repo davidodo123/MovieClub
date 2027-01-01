@@ -17,6 +17,7 @@ export default async function Inicio() {
   const conReview = registros.filter((r) => r.v.review);
   const [primera, ...otras] = conReview.slice(0, 5);
   const ultima = entradas[0];
+  const conEntrada = new Set(entradas.map((e) => e.peli)).size;
   const favoritas = FAVORITAS.flatMap((s) => porSlug.get(s) ?? []);
 
   return (
@@ -25,7 +26,7 @@ export default async function Inicio() {
 
       <section className="portada">
         <div className="portada-texto">
-          <h2>{pelis.length} pelis vistas. De {entradas.length} guardo la entrada.</h2>
+          <h2>{pelis.length} pelis vistas. De {conEntrada} guardo la entrada.</h2>
           <p>
             La más reciente es del {fecha(ultima.fecha)}.
           </p>

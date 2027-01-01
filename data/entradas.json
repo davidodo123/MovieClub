@@ -30,6 +30,66 @@
   "color": "#cdb49e"
  },
  {
+  "id": "dune-part-two",
+  "peli": "dune-part-two-2024",
+  "fecha": "2026-12-08",
+  "hora": "20:20",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#f6ce75"
+ },
+ {
+  "id": "the-omen",
+  "peli": "the-omen-1976",
+  "fecha": "2026-12-03",
+  "hora": "19:00",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#f67579"
+ },
+ {
+  "id": "wild-horse-nine",
+  "peli": "wild-horse-nine-2026",
+  "fecha": "2026-11-20",
+  "hora": "16:55",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#75f6ae"
+ },
+ {
+  "id": "wildwood",
+  "peli": "wildwood-2026",
+  "fecha": "2026-10-25",
+  "hora": "20:20",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#dfb78c"
+ },
+ {
+  "id": "heart-of-the-beast",
+  "peli": "heart-of-the-beast-2026",
+  "fecha": "2026-10-11",
+  "hora": "20:00",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#d9b893"
+ },
+ {
+  "id": "digger",
+  "peli": "digger-2026",
+  "fecha": "2026-10-09",
+  "hora": "19:50",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#eeb37e"
+ },
+ {
   "id": "la-bola-negra",
   "peli": "la-bola-negra-2026",
   "fecha": "2026-09-30",
@@ -38,6 +98,36 @@
   "sala": "12",
   "butaca": "19",
   "color": "#e58687"
+ },
+ {
+  "id": "resident-evil",
+  "peli": "resident-evil-2026",
+  "fecha": "2026-09-23",
+  "hora": "19:30",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#f67577"
+ },
+ {
+  "id": "practical-magic-2",
+  "peli": "practical-magic-2-2026",
+  "fecha": "2026-09-16",
+  "hora": "19:00",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#d498a5"
+ },
+ {
+  "id": "spider-man-brand-new-day-2",
+  "peli": "spider-man-brand-new-day-2026",
+  "fecha": "2026-07-30",
+  "hora": "20:40",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#f6757e"
  },
  {
   "id": "spider-man-brand-new-day",
@@ -50,6 +140,26 @@
   "color": "#e1a08a"
  },
  {
+  "id": "the-odyssey-2",
+  "peli": "the-odyssey-2026",
+  "fecha": "2026-07-18",
+  "hora": "20:40",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#f6ab75"
+ },
+ {
+  "id": "the-odyssey",
+  "peli": "the-odyssey-2026",
+  "fecha": "2026-07-17",
+  "hora": "20:40",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#8cb6df"
+ },
+ {
   "id": "akira",
   "peli": "akira-1988",
   "fecha": "2026-07-08",
@@ -60,6 +170,166 @@
   "color": "#f67975"
  },
  {
+  "id": "obsession",
+  "peli": "obsession-2025",
+  "fecha": "2026-07-01",
+  "hora": "19:40",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#f6757d"
+ },
+ {
+  "id": "disclosure-day-2",
+  "peli": "disclosure-day-2026",
+  "fecha": "2026-06-24",
+  "hora": "21:40",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#f6c275"
+ },
+ {
+  "id": "disclosure-day",
+  "peli": "disclosure-day-2026",
+  "fecha": "2026-06-17",
+  "hora": "18:40",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#b9b6b2"
+ },
+ {
+  "id": "masters-of-the-universe",
+  "peli": "masters-of-the-universe-2026",
+  "fecha": "2026-06-11",
+  "hora": "19:35",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#f67775"
+ },
+ {
+  "id": "the-sheep-detectives",
+  "peli": "the-sheep-detectives-2026",
+  "fecha": "2026-06-10",
+  "hora": "19:50",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#ebd181"
+ },
+ {
+  "id": "backrooms",
+  "peli": "backrooms-2026",
+  "fecha": "2026-06-09",
+  "hora": "21:30",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#f6ec75"
+ },
+ {
+  "id": "scary-movie",
+  "peli": "scary-movie-2026",
+  "fecha": "2026-06-09",
+  "hora": "21:30",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#f6ec75"
+ },
+ {
+  "id": "the-drama",
+  "peli": "the-drama-2026",
+  "fecha": "2026-06-08",
+  "hora": "22:30",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#e8a383"
+ },
+ {
+  "id": "the-lord-of-the-rings-the-return-of-the-king",
+  "peli": "the-lord-of-the-rings-the-return-of-the-king-2003",
+  "fecha": "2026-06-04",
+  "hora": "19:30",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#deb88d"
+ },
+ {
+  "id": "michael",
+  "peli": "michael-2026",
+  "fecha": "2026-05-09",
+  "hora": "21:30",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#d7b795"
+ },
+ {
+  "id": "the-devil-wears-prada-2",
+  "peli": "the-devil-wears-prada-2-2026",
+  "fecha": "2026-05-06",
+  "hora": "19:20",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#f67775"
+ },
+ {
+  "id": "project-hail-mary",
+  "peli": "project-hail-mary-2026",
+  "fecha": "2026-02-01",
+  "hora": "20:40",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#ea9a82"
+ },
+ {
+  "id": "marty-supreme",
+  "peli": "marty-supreme-2025",
+  "fecha": "2026-02-01",
+  "hora": "20:40",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#f69c75"
+ },
+ {
+  "id": "hamnet",
+  "peli": "hamnet-2025",
+  "fecha": "2026-01-29",
+  "hora": "16:50",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#cbb8a0"
+ },
+ {
+  "id": "28-years-later-the-bone-temple",
+  "peli": "28-years-later-the-bone-temple-2026",
+  "fecha": "2026-01-22",
+  "hora": "16:50",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#b9b6b2"
+ },
+ {
+  "id": "nosferatu",
+  "peli": "nosferatu-2024",
+  "fecha": "2025-12-30",
+  "hora": "22:20",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#93b7d9"
+ },
+ {
   "id": "avatar-fire-and-ash",
   "peli": "avatar-fire-and-ash-2025",
   "fecha": "2025-12-19",
@@ -68,6 +338,16 @@
   "sala": "4",
   "butaca": "19",
   "color": "#e3a188"
+ },
+ {
+  "id": "kraven-the-hunter",
+  "peli": "kraven-the-hunter-2024",
+  "fecha": "2025-12-13",
+  "hora": "18:40",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#b9b6b2"
  },
  {
   "id": "wicked-for-good",
@@ -90,6 +370,36 @@
   "color": "#9ac0d2"
  },
  {
+  "id": "tron-ares",
+  "peli": "tron-ares-2025",
+  "fecha": "2025-10-13",
+  "hora": "16:50",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#f39578"
+ },
+ {
+  "id": "avatar-the-way-of-water",
+  "peli": "avatar-the-way-of-water-2022",
+  "fecha": "2025-10-03",
+  "hora": "20:25",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#82e1e9"
+ },
+ {
+  "id": "one-battle-after-another",
+  "peli": "one-battle-after-another-2025",
+  "fecha": "2025-09-28",
+  "hora": "18:00",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#d6c296"
+ },
+ {
   "id": "demon-slayer-kimetsu-no-yaiba-infinity-castle",
   "peli": "demon-slayer-kimetsu-no-yaiba-infinity-castle-2025",
   "fecha": "2025-09-12",
@@ -98,6 +408,206 @@
   "sala": "13",
   "butaca": "21",
   "color": "#7597f6"
+ },
+ {
+  "id": "materialists",
+  "peli": "materialists-2025",
+  "fecha": "2025-08-30",
+  "hora": "19:15",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#f67578"
+ },
+ {
+  "id": "weapons",
+  "peli": "weapons-2025",
+  "fecha": "2025-08-18",
+  "hora": "19:40",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#b9b6b2"
+ },
+ {
+  "id": "karate-kid-legends",
+  "peli": "karate-kid-legends-2025",
+  "fecha": "2025-08-10",
+  "hora": "16:00",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#f69b75"
+ },
+ {
+  "id": "the-fantastic-four-first-steps",
+  "peli": "the-fantastic-4-first-steps-2025",
+  "fecha": "2025-07-25",
+  "hora": "16:00",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#75baf6"
+ },
+ {
+  "id": "28-days-later",
+  "peli": "28-days-later-2002",
+  "fecha": "2025-07-22",
+  "hora": "22:00",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#f67575"
+ },
+ {
+  "id": "f1",
+  "peli": "f1-2025",
+  "fecha": "2025-07-17",
+  "hora": "21:20",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#f67675"
+ },
+ {
+  "id": "how-to-train-your-dragon",
+  "peli": "how-to-train-your-dragon-2025",
+  "fecha": "2025-07-16",
+  "hora": "19:50",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#87afe4"
+ },
+ {
+  "id": "superman",
+  "peli": "superman-2025",
+  "fecha": "2025-07-15",
+  "hora": "19:00",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#7fcfed"
+ },
+ {
+  "id": "28-years-later",
+  "peli": "28-years-later-2025",
+  "fecha": "2025-06-26",
+  "hora": "21:50",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#efa07c"
+ },
+ {
+  "id": "mission-impossible-the-final-reckoning",
+  "peli": "mission-impossible-the-final-reckoning-2025",
+  "fecha": "2025-06-03",
+  "hora": "18:20",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#c7e18a"
+ },
+ {
+  "id": "final-destination-bloodlines",
+  "peli": "final-destination-bloodlines-2025",
+  "fecha": "2025-06-02",
+  "hora": "20:20",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#f6b275"
+ },
+ {
+  "id": "sinners",
+  "peli": "sinners-2025",
+  "fecha": "2025-05-10",
+  "hora": "21:20",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#759cf6"
+ },
+ {
+  "id": "thunderbolts",
+  "peli": "thunderbolts-2025",
+  "fecha": "2025-05-09",
+  "hora": "21:10",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#f6ee75"
+ },
+ {
+  "id": "thunderbolts-2",
+  "peli": "thunderbolts-2025",
+  "fecha": "2025-05-03",
+  "hora": "18:40",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#f6de75"
+ },
+ {
+  "id": "a-minecraft-movie",
+  "peli": "a-minecraft-movie-2025",
+  "fecha": "2025-04-04",
+  "hora": "19:20",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#f1d17a"
+ },
+ {
+  "id": "sonic-the-hedgehog-3",
+  "peli": "sonic-the-hedgehog-3-2024",
+  "fecha": "2025-01-01",
+  "hora": "22:20",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#b9b6b2"
+ },
+ {
+  "id": "gladiator-ii",
+  "peli": "gladiator-ii-2024",
+  "fecha": "2024-11-15",
+  "hora": "19:00",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#e9b682"
+ },
+ {
+  "id": "venom-the-last-dance",
+  "peli": "venom-the-last-dance-2024",
+  "fecha": "2024-10-28",
+  "hora": "18:10",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#e3b688"
+ },
+ {
+  "id": "the-wild-robot",
+  "peli": "the-wild-robot-2024",
+  "fecha": "2024-10-25",
+  "hora": "18:10",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#ed7def"
+ },
+ {
+  "id": "deadpool-and-wolverine",
+  "peli": "deadpool-and-wolverine-2024",
+  "fecha": "2024-07-26",
+  "hora": "18:10",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#e3a088"
  },
  {
   "id": "demon-slayer-kimetsu-no-yaiba-to-the-swordsmith-village",
@@ -138,5 +648,75 @@
   "sala": "3",
   "butaca": "16",
   "color": "#75bff6"
+ },
+ {
+  "id": "black-widow",
+  "peli": "black-widow-2021",
+  "fecha": "2021-07-13",
+  "hora": "20:50",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#f6757f"
+ },
+ {
+  "id": "sonic-the-hedgehog",
+  "peli": "sonic-the-hedgehog-2020",
+  "fecha": "2020-03-09",
+  "hora": "17:30",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#d4a998"
+ },
+ {
+  "id": "spider-man-far-from-home",
+  "peli": "spider-man-far-from-home-2019",
+  "fecha": "2019-07-10",
+  "hora": "16:00",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#f6bd75"
+ },
+ {
+  "id": "toy-story-4",
+  "peli": "toy-story-4-2019",
+  "fecha": "2019-06-24",
+  "hora": "16:00",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#75aff6"
+ },
+ {
+  "id": "godzilla-king-of-the-monsters",
+  "peli": "godzilla-king-of-the-monsters-2019",
+  "fecha": "2019-06-22",
+  "hora": "16:40",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#75cef6"
+ },
+ {
+  "id": "avengers-endgame",
+  "peli": "avengers-endgame-2019",
+  "fecha": "2019-05-01",
+  "hora": "18:00",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#d0b69b"
+ },
+ {
+  "id": "captain-marvel",
+  "peli": "captain-marvel-2019",
+  "fecha": "2019-03-08",
+  "hora": "18:00",
+  "cine": null,
+  "sala": null,
+  "butaca": null,
+  "color": "#f67577"
  }
 ]

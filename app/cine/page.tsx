@@ -13,7 +13,7 @@ export default async function Cine() {
   return (
     <>
       <h1>En el cine</h1>
-      <p className="entradilla">Una entrada por cada peli. Entra en cualquiera para darle la vuelta y ver la sesión.</p>
+      <p className="entradilla">Una entrada por cada vez que voy. Entra en cualquiera para darle la vuelta y ver la sesión.</p>
       {/* Es una página HTML suelta, fuera de Next: enlace normal, con carga completa */}
       <p className="crear"><a className="boton" href="/crear-entrada">Crear entrada</a></p>
       {anios.map((a) => (

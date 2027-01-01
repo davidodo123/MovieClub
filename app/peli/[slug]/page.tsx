@@ -29,7 +29,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function PeliPagina({ params }: Props) {
   const p = await getPeli((await params).slug);
   if (!p) notFound();
-  const e = entradaDe(p.slug);
+  const sesiones = entradas.filter((x) => x.peli === p.slug);
+  const e = sesiones[0];
   const reviews = p.visionados.filter((v) => v.review);
   const fechas = p.visionados.filter((v) => v.fecha);
   const enTops = tops.flatMap((t) => {
@@ -76,14 +77,14 @@ export default async function PeliPagina({ params }: Props) {
           <p><a href={p.url}>Ver en Letterboxd</a></p>
           {e && (
             <dl className="datos">
-              <div><dt>Sesión</dt><dd>{fecha(e.fecha)}{e.hora && `, ${e.hora}`}</dd></div>
+              <div><dt>{sesiones.length > 1 ? "Sesiones" : "Sesión"}</dt><dd>{sesiones.map((x) => `${fecha(x.fecha)}${x.hora ? `, ${x.hora}` : ""}`).join("; ")}</dd></div>
             </dl>
           )}
         </section>
         {e && (
           <section className="sesion">
-            <h2>La entrada</h2>
-            <Ticket id={e.id} nombre={p.nombre} />
+            <h2>{sesiones.length > 1 ? "Las entradas" : "La entrada"}</h2>
+            {sesiones.map((x) => <Ticket key={x.id} id={x.id} nombre={p.nombre} />)}
           </section>
         )}
       </div>
