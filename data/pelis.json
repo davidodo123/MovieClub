@@ -27602,5 +27602,45 @@
    }
   ],
   "revisada": true
+ },
+ {
+  "slug": "eternal-sunshine-of-the-spotless-mind-2004",
+  "nombre": "Eternal Sunshine of the Spotless Mind",
+  "titulo": null,
+  "anio": 2004,
+  "nota": 4.5,
+  "like": true,
+  "director": "Michel Gondry",
+  "reparto": [
+   "Jim Carrey",
+   "Kate Winslet",
+   "Kirsten Dunst",
+   "Mark Ruffalo",
+   "Elijah Wood",
+   "Tom Wilkinson",
+   "Jane Adams",
+   "David Cross"
+  ],
+  "generos": [
+   "Ciencia ficción",
+   "Romance",
+   "Drama"
+  ],
+  "minutos": 108,
+  "poster": "https://a.ltrbxd.com/resized/sm/upload/ay/bp/kl/1y/uBfQ7IGpi0jXSP3GPCzp9Pzm10v-0-600-0-900-crop.jpg?v=116621c401",
+  "saga": null,
+  "sinopsis": "Joel Barish, heartbroken that his girlfriend underwent a procedure to erase him from her memory, decides to do the same. However, as he watches his memories of her fade away, he realises that he still loves her, and may be too late to correct his mistake.",
+  "idioma": "en",
+  "tmdb": 38,
+  "url": "https://letterboxd.com/davidodo/film/eternal-sunshine-of-the-spotless-mind/",
+  "visionados": [
+   {
+    "fecha": "2027-01-01",
+    "nota": 4.5,
+    "repetida": false,
+    "review": "La película parte de la tentación humana de querer eliminar el sufrimiento de un plumazo. Su mensaje central es que si borras el dolor, borras también el aprendizaje y una parte de tu identidad. Los recuerdos malos no son \"basura\" que haya que eliminar; son las cicatrices que nos enseñan qué queremos, qué no queremos y quiénes somos.\n\nEl momento más potente de la película llega al final, cuando Joel y Clementine escuchan las cintas en las que se destrozan verbalmente el uno al otro. Ya saben que se van a aburrir, que se van a hacer daño y que probablemente vuelvan a romper.\n\nCuando Joel responde simplemente \"Okay\" (y ella hace lo mismo), el mensaje es brutalmente honesto: amar de verdad no es encontrar a alguien perfecto con quien nunca vas a discutir, sino elegir conscientemente a una persona imperfecta aun sabiendo que te puede romper el corazón.\n\nA través de Clementine, la película lanza una crítica directa a la idea de la \"media naranja\" o de buscar a alguien que nos \"salve\" de nuestra propia tristeza. Ella deja claro que no existe una persona mágica que vaya a arreglar tu vida ni a completarte. Las relaciones fallan cuando proyectamos en el otro una fantasía en lugar de ver a una persona real con sus propios traumas y defectos.\n\n\"Blessed are the forgetful, for they get the better even of their blunders.\""
+   }
+  ],
+  "revisada": true
  }
 ]
