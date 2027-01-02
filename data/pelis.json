@@ -27642,5 +27642,45 @@
    }
   ],
   "revisada": true
+ },
+ {
+  "slug": "casino-royale-1967",
+  "nombre": "Casino Royale",
+  "titulo": null,
+  "anio": 1967,
+  "nota": 2,
+  "like": false,
+  "director": "Val Guest, Ken Hughes, John Huston, Joseph McGrath, Robert Parrish",
+  "reparto": [
+   "Peter Sellers",
+   "Ursula Andress",
+   "David Niven",
+   "Orson Welles",
+   "Joanna Pettet",
+   "Daliah Lavi",
+   "Woody Allen",
+   "Deborah Kerr"
+  ],
+  "generos": [
+   "Acción",
+   "Comedia",
+   "Aventura"
+  ],
+  "minutos": 131,
+  "poster": "https://a.ltrbxd.com/resized/film-poster/4/4/7/0/1/44701-casino-royale-0-600-0-900-crop.jpg?v=ae56253786",
+  "saga": null,
+  "sinopsis": "Sir James Bond is called back out of retirement to stop SMERSH. In order to trick SMERSH, James thinks up the ultimate plan - that every agent will be named 'James Bond'. One of the Bonds, whose real name is Evelyn Tremble is sent to take on Le Chiffre in a game of baccarat, but all the Bonds get more than they can handle.",
+  "idioma": "en",
+  "tmdb": 12208,
+  "url": "https://letterboxd.com/davidodo/film/casino-royale/",
+  "visionados": [
+   {
+    "fecha": "2026-12-02",
+    "nota": 2,
+    "repetida": false,
+    "review": null
+   }
+  ],
+  "revisada": true
  }
 ]
