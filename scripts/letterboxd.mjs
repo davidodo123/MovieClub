@@ -5,13 +5,12 @@ import { execFileSync } from "node:child_process";
 import { existsSync, mkdtempSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
-import { clave, leerRss, mezclar, slug, texto } from "../lib/util.mjs";
+import { LISTAS, clave, leerRss, mezclar, slug, texto } from "../lib/util.mjs";
 import { completar, ficha } from "./ficha.mjs";
 
 const USUARIO = "davidodo";
 const PELIS = new URL("../data/pelis.json", import.meta.url);
 const TOPS = new URL("../data/tops.json", import.meta.url);
-const LISTAS = ["top-2026-1", "top-2025", "top-150-movies", "una-al-ano-no-hace-dano", "sagas-fav", "christopher-nolan", "wes-anderson", "james-bond"];
 
 let dir = process.argv[2];
 if (!dir || !existsSync(dir)) {

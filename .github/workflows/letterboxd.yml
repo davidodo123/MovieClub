@@ -1,4 +1,4 @@
-# Guarda cada día las pelis nuevas de Letterboxd. Para hacerlo ya: Actions, "Guardar pelis", Run workflow.
+# Guarda cada día las pelis nuevas y las listas de Letterboxd. Para hacerlo ya: Actions, "Guardar pelis", Run workflow.
 name: Guardar pelis
 on:
   schedule:
@@ -20,9 +20,12 @@ jobs:
         with:
           node-version: 24
       - run: node scripts/guardar.mjs
-      - run: |
+      - run: node scripts/listas.mjs
+      # Aunque falle una lista, se guarda lo demás
+      - if: ${{ !cancelled() }}
+        run: |
           git diff --quiet && echo "Nada nuevo" && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Pelis nuevas de Letterboxd" data/pelis.json
+          git commit -m "Datos nuevos de Letterboxd" data/pelis.json data/tops.json
           git push

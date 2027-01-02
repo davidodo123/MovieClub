@@ -2,7 +2,7 @@
 // El export no los trae: abre la lista en Chrome, baja hasta el final y guárdala con Ctrl+S, "Página web completa".
 // Uso: npm run posters -- "C:/ruta/Mi lista.html"   (vale pasar varias)
 import { readFileSync, writeFileSync } from "node:fs";
-import { clave, texto } from "../lib/util.mjs";
+import { slugDe, texto } from "../lib/util.mjs";
 
 const leer = (n) => JSON.parse(readFileSync(new URL(`../data/${n}.json`, import.meta.url), "utf8"));
 const guardar = (n, x) => writeFileSync(new URL(`../data/${n}.json`, import.meta.url), JSON.stringify(x, null, 1));
@@ -15,21 +15,11 @@ function posterDe(x) {
   return tmdb ? `https://image.tmdb.org/t/p/w500/${tmdb}.jpg` : url?.replace(/-0-\d+-0-\d+-crop/, "-0-600-0-900-crop");
 }
 
-/** Si dos pelis comparten título y año, decide el número de la peli en Letterboxd, que sale en su póster. */
-function slugDe(nombre, anio, id) {
-  const base = clave(nombre, anio);
-  const iguales = pelis.filter((p) => clave(p.nombre, p.anio) === base);
-  if (iguales.length < 2) return iguales[0]?.slug ?? base;
-  const suya = iguales.find((p) => p.poster?.includes(`/${id}-`));
-  if (!suya) console.warn(`Hay varias "${nombre}" (${anio}) y no sé cuál es: la salto.`);
-  return suya?.slug;
-}
-
 for (const archivo of process.argv.slice(2)) {
   const html = readFileSync(archivo, "utf8").replace(/&quot;/g, '"');
   const lista = html.split('data-component-class="LazyPoster"').slice(1).flatMap((x) => {
     const [, nombre, anio] = texto(x.match(/data-item-name="([^"]+)"/)?.[1] ?? "").match(/^(.*) \((\d{4})\)$/) ?? [];
-    const slug = nombre && slugDe(nombre, anio, x.match(/"uid":"film:(\d+)"/)?.[1]);
+    const slug = nombre && slugDe(pelis, nombre, anio, x.match(/"uid":"film:(\d+)"/)?.[1]);
     return slug ? [{ slug, nombre, anio: Number(anio), enlace: x.match(/data-item-link="([^"]+)"/)[1],
       poster: posterDe(x) }] : [];
   });

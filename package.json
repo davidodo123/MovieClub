@@ -13,6 +13,7 @@
     "tipos": "tsc --noEmit",
     "letterboxd": "node scripts/letterboxd.mjs",
     "guardar": "node scripts/guardar.mjs",
+    "listas": "node scripts/listas.mjs",
     "posters": "node scripts/posters.mjs",
     "entradas": "node scripts/entradas.mjs"
   },
